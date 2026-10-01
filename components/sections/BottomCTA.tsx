@@ -14,22 +14,12 @@ const TRUST_ITEMS = [
 
 export function BottomCTA() {
   return (
-    <section className="relative py-24 px-4 bg-gradient-to-br from-[#0d1f3c] via-[#1A2744] to-[#1e2d50] overflow-hidden" id="contact">
+    <section className="relative py-24 px-4 bg-[#1A2744] overflow-hidden" id="contact">
       {/* 背景画像 */}
       <div className="absolute inset-0 bg-[url('/images/hero/hero-bg.jpg')] bg-cover bg-center opacity-10" />
 
-      {/* 幾何学パターン — radial gradient dots */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          backgroundImage: 'radial-gradient(circle, rgba(201,169,110,0.08) 1px, transparent 1px)',
-          backgroundSize: '40px 40px',
-        }}
-      />
-
-      {/* 装飾円 */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full border border-[#C9A96E]/6 pointer-events-none" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] rounded-full border border-[#C9A96E]/8 pointer-events-none" />
+      {/* 可読性スクリム（dots パターンと装飾円2枚を削除。背景写真の上で文字を読ませるための機能だけ残す） */}
+      <div aria-hidden="true" className="absolute inset-0 pointer-events-none bg-[#1A2744]/55" />
 
       <div className="relative z-10 max-w-3xl mx-auto text-center text-white">
         <motion.div

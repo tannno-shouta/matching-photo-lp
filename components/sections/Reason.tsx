@@ -40,11 +40,8 @@ export function Reason() {
               whileInView={{ opacity: 1, x: 0, scale: 1 }}
               viewport={{ once: true, margin: '-80px' }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="relative flex gap-0 bg-white rounded-2xl shadow-sm border border-[#E5E7EB] overflow-hidden hover:shadow-md hover:border-[#C9A96E]/30 transition-all duration-300"
+              className="relative flex gap-0 bg-white rounded-2xl border border-[#E5E7EB] overflow-hidden hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
-              {/* ゴールドのアクセントライン */}
-              <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-[#C9A96E] via-[#E8C97A] to-[#C9A96E]" />
-
               {/* 大きな番号 */}
               <div className="flex-shrink-0 flex items-center pl-6 pr-2 sm:pr-4">
                 <span

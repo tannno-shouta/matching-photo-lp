@@ -39,9 +39,6 @@ export function TestimonialCard({
         &ldquo;
       </div>
 
-      {/* 上部ゴールドライン */}
-      <div className="absolute top-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-[#C9A96E]/40 to-transparent" />
-
       <div className="flex gap-0.5 mb-3" role="img" aria-label={`5段階中 ${rating}`}>
         {Array.from({ length: rating }).map((_, i) => (
           <span key={i} aria-hidden="true" className="text-accent-ink text-base">

@@ -5,7 +5,6 @@ import { useRef } from 'react';
 import { STATS, TESTIMONIALS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 import { TestimonialCard } from '../ui/TestimonialCard';
-import { AnimatedCounter } from '../ui/AnimatedCounter';
 
 export function Testimonials() {
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -18,14 +17,6 @@ export function Testimonials() {
 
   return (
     <section className="relative py-20 px-4 bg-[#0d1f3c] overflow-hidden" id="testimonials">
-      {/* diagonal ストライプパターン */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          backgroundImage: 'repeating-linear-gradient(-45deg, transparent, transparent 30px, rgba(201,169,110,0.04) 30px, rgba(201,169,110,0.04) 31px)',
-        }}
-      />
-
       <div className="relative z-10 max-w-5xl mx-auto">
         <SectionHeading
           eyebrow="Testimonials"
@@ -46,11 +37,8 @@ export function Testimonials() {
               className="bg-white/8 rounded-2xl p-5 text-center border border-white/10 hover:border-[#C9A96E]/40 hover:shadow-md transition-all duration-300"
             >
               <p className="text-3xl font-bold text-[#E8C97A] tabular-nums">
-                <AnimatedCounter
-                  value={stat.value}
-                  suffix={stat.suffix}
-                  decimals={stat.suffix.includes('倍') ? 1 : 0}
-                />
+                {stat.suffix.includes('倍') ? stat.value.toFixed(1) : stat.value}
+                {stat.suffix}
               </p>
               <p className="text-white/60 text-xs mt-1">{stat.label}</p>
             </motion.div>

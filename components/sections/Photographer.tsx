@@ -41,11 +41,8 @@ function PhotographerCard({
       whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
       transition={{ duration: 0.6, delay: index * 0.1 }}
-      className="relative bg-white rounded-2xl border border-[#E5E7EB] shadow-sm overflow-hidden hover:shadow-md hover:border-[#C9A96E]/30 transition-all duration-300 flex flex-col"
+      className="relative bg-white rounded-2xl border border-[#E5E7EB] overflow-hidden hover:border-[#C9A96E]/40 transition-colors duration-300 flex flex-col"
     >
-      {/* 上部ゴールドライン */}
-      <div className="h-1 bg-gradient-to-r from-[#C9A96E] via-[#E8C97A] to-[#C9A96E]" />
-
       {/* 顔写真エリア */}
       <div className="relative aspect-[4/3] bg-gradient-to-br from-[#1A2744] via-[#243359] to-[#1e2d50] overflow-hidden">
         {imageSrc ? (
@@ -160,14 +157,6 @@ function PhotographerCard({
 function PlaceholderPortrait() {
   return (
     <div className="absolute inset-0 flex items-center justify-center">
-      {/* diagonal ストライプ（既存サイトと同じパターン） */}
-      <div
-        className="absolute inset-0 opacity-40"
-        style={{
-          backgroundImage:
-            'repeating-linear-gradient(-45deg, transparent, transparent 20px, rgba(201,169,110,0.12) 20px, rgba(201,169,110,0.12) 21px)',
-        }}
-      />
       <svg
         aria-hidden="true"
         focusable="false"

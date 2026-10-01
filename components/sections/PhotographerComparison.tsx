@@ -22,9 +22,6 @@ export function PhotographerComparison() {
 
   return (
     <section className="relative py-20 px-4 bg-[#F5F1EA] overflow-hidden" id="photographer-comparison">
-      {/* 装飾：右下のゴールドの円 */}
-      <div className="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-[#C9A96E]/8 pointer-events-none" />
-
       <div className="relative z-10 max-w-5xl mx-auto">
         <SectionHeading
           eyebrow="Pro vs App-Specialized"
@@ -91,11 +88,8 @@ export function PhotographerComparison() {
             whileInView={shouldReduceMotion ? undefined : { opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="relative bg-white border-2 border-[#C9A96E] rounded-2xl p-6 sm:p-7 shadow-lg shadow-[#C9A96E]/10"
+            className="relative bg-white border-2 border-[#C9A96E] rounded-2xl p-6 sm:p-7"
           >
-            {/* ゴールドの上ボーダー */}
-            <div className="absolute top-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-[#C9A96E] to-transparent" />
-
             {/* チェックのバッジ */}
             <div className="absolute -top-3 left-6 inline-flex items-center gap-1.5 bg-gradient-to-r from-[#C9A96E] to-[#E8C97A] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow-md">
               <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
@@ -149,10 +143,6 @@ export function PhotographerComparison() {
           className="relative max-w-3xl mx-auto"
         >
           <div className="relative bg-[#1A2744] rounded-2xl p-7 sm:p-9 overflow-hidden">
-            {/* 装飾：左上のゴールドアクセント */}
-            <div className="absolute top-0 left-0 w-32 h-px bg-gradient-to-r from-[#C9A96E] to-transparent" />
-            <div className="absolute top-0 left-0 w-px h-32 bg-gradient-to-b from-[#C9A96E] to-transparent" />
-
             <p className="text-[#C9A96E] text-[11px] font-bold tracking-[0.25em] uppercase mb-3">
               Why it works — なぜ"友達感"が効くのか
             </p>

@@ -30,17 +30,6 @@ export function BeforeAfter() {
 
   return (
     <section className="relative py-20 px-4 bg-[#1A2744] overflow-hidden" id="before-after">
-      {/* diagonal ストライプパターン */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          backgroundImage: 'repeating-linear-gradient(-45deg, transparent, transparent 30px, rgba(201,169,110,0.04) 30px, rgba(201,169,110,0.04) 31px)',
-        }}
-      />
-
-      {/* 右上の装飾円 */}
-      <div className="absolute top-0 right-0 w-96 h-96 rounded-full border border-[#C9A96E]/8 -translate-y-1/2 translate-x-1/2 pointer-events-none" />
-
       <div className="relative z-10 max-w-4xl mx-auto">
         <SectionHeading
           eyebrow="Before / After"
@@ -108,9 +97,6 @@ export function BeforeAfter() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className="relative bg-white/8 border border-white/10 rounded-2xl p-4 overflow-hidden group hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
-              {/* ゴールドの上ボーダー */}
-              <div className="absolute top-0 left-4 right-4 h-px bg-gradient-to-r from-transparent via-[#C9A96E]/50 to-transparent" />
-
               <p className="text-[#C9A96E] text-[10px] font-bold mb-3 tracking-widest uppercase">{item.label}</p>
               <p className="text-white/40 text-xs line-through mb-1">{item.before}</p>
               <p

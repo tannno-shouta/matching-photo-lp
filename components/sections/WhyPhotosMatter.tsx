@@ -47,17 +47,8 @@ export function WhyPhotosMatter() {
           whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6 }}
-          className="relative bg-[#1A2744] rounded-2xl p-6 sm:p-8 shadow-lg overflow-hidden"
+          className="relative bg-[#1A2744] rounded-2xl p-6 sm:p-8 overflow-hidden"
         >
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 opacity-30 pointer-events-none"
-            style={{
-              backgroundImage:
-                'repeating-linear-gradient(-45deg, transparent, transparent 24px, rgba(201,169,110,0.06) 24px, rgba(201,169,110,0.06) 25px)',
-            }}
-          />
-
           <h3
             className="relative text-white text-xl sm:text-2xl font-bold mb-5 text-center"
             style={{ fontFamily: 'var(--font-heading)' }}

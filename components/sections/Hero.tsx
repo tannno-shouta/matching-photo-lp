@@ -3,7 +3,6 @@
 import { motion, useReducedMotion, type Variants } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { Button } from '../ui/Button';
-import { AnimatedCounter } from '../ui/AnimatedCounter';
 import { LINE_URL, STATS } from '@/lib/constants';
 
 const containerVariants: Variants = {
@@ -31,9 +30,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* 背景グラデーション（パレット統一版） */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#0d1f3c] via-[#1A2744] to-[#1e2d50]" />
+    <section className="relative min-h-[100dvh] flex items-center justify-center overflow-hidden bg-[#1A2744]">
 
       {/* 背景動画（いいね0→撮影→通知→彼女 の15秒ストーリーループ）。再生されない環境はグラデーションのみ */}
       {allowVideo && !shouldReduceMotion && (
@@ -54,30 +51,12 @@ export function Hero() {
         </video>
       )}
 
-      {/* ノイズテクスチャ */}
+      {/* 可読性スクリム。動画の明るいフレームでも文字のコントラストを保つための“機能”で、
+          ここが唯一残す重ね物。削除した装飾は、ノイズ / 円2枚 / 縦ライン2本 / diagonal の計6枚。
+          どれも意味を持たず、写真と動画という本来の主役を濁らせていた。 */}
       <div
-        className="absolute inset-0 opacity-30"
-        style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E")`,
-          backgroundRepeat: 'repeat',
-          backgroundSize: '200px 200px',
-        }}
-      />
-
-      {/* 幾何学的装飾 — 右上の大きな円 */}
-      <div className="absolute -top-32 -right-32 w-[480px] h-[480px] rounded-full border border-[#C9A96E]/10 pointer-events-none" />
-      <div className="absolute -top-20 -right-20 w-[320px] h-[320px] rounded-full border border-[#C9A96E]/15 pointer-events-none" />
-
-      {/* 幾何学的装飾 — 左下のライン */}
-      <div className="absolute bottom-24 left-8 w-px h-32 bg-gradient-to-b from-transparent via-[#C9A96E]/25 to-transparent pointer-events-none hidden lg:block" />
-      <div className="absolute bottom-24 left-14 w-px h-20 bg-gradient-to-b from-transparent via-[#C9A96E]/15 to-transparent pointer-events-none hidden lg:block" />
-
-      {/* diagonal ライン装飾 */}
-      <div
-        className="absolute inset-0 pointer-events-none opacity-25"
-        style={{
-          backgroundImage: 'repeating-linear-gradient(-45deg, transparent, transparent 40px, rgba(201,169,110,0.03) 40px, rgba(201,169,110,0.03) 41px)',
-        }}
+        aria-hidden="true"
+        className="absolute inset-0 pointer-events-none bg-gradient-to-b from-[#1A2744]/70 via-[#1A2744]/45 to-[#1A2744]/80"
       />
 
       {/* コンテンツ */}
@@ -90,10 +69,7 @@ export function Hero() {
         {/* バッジ */}
         <motion.div variants={itemVariants} className="mb-6">
           <span className="inline-flex items-center gap-2 bg-[#C9A96E]/15 border border-[#C9A96E]/50 text-[#C9A96E] text-sm font-bold px-5 py-2.5 rounded-full tracking-widest uppercase">
-            <span
-              className={`w-1.5 h-1.5 bg-[#C9A96E] rounded-full inline-block ${shouldReduceMotion ? '' : 'animate-pulse'}`}
-              aria-hidden="true"
-            />
+            <span className="w-1.5 h-1.5 bg-[#C9A96E] rounded-full inline-block" aria-hidden="true" />
             福岡の男性向け &quot;垢抜け&quot;プロフ撮影
           </span>
         </motion.div>
@@ -151,11 +127,8 @@ export function Hero() {
               className="bg-white/8 backdrop-blur-sm border border-white/15 rounded-xl px-4 py-3 hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
               <p className="text-2xl font-bold text-[#E8C97A] tabular-nums">
-                <AnimatedCounter
-                  value={stat.value}
-                  suffix={stat.suffix}
-                  decimals={stat.suffix.includes('倍') ? 1 : 0}
-                />
+                {stat.suffix.includes('倍') ? stat.value.toFixed(1) : stat.value}
+                {stat.suffix}
               </p>
               <p className="text-xs text-white/60 mt-1">{stat.label}</p>
             </div>
@@ -163,17 +136,6 @@ export function Hero() {
         </motion.div>
       </motion.div>
 
-      {/* スクロールインジケーター */}
-      <motion.div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
-        animate={shouldReduceMotion ? undefined : { y: [0, 8, 0] }}
-        transition={shouldReduceMotion ? undefined : { duration: 1.5, repeat: Infinity }}
-      >
-        <div className="w-6 h-10 border border-white/30 rounded-full flex items-start justify-center pt-2">
-          <div className="w-1.5 h-3 bg-[#C9A96E]/70 rounded-full" />
-        </div>
-        <span className="text-white/30 text-[10px] tracking-[0.2em] uppercase">scroll</span>
-      </motion.div>
     </section>
   );
 }

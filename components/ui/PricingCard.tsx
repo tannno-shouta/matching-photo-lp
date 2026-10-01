@@ -37,33 +37,19 @@ export function PricingCard({
           : 'bg-white text-[#1A1A1A] shadow-md border border-[#E5E7EB] hover:border-[#C9A96E]/30 hover:shadow-lg transition-all duration-300'
       }`}
     >
-      {/* 背景パターンは overflow-hidden なし版のため疑似要素ではなく内側 div で対応 */}
-      {/* おすすめプランの背景パターン */}
+      {/* おすすめリボンバッジ。背景の diagonal パターンと上部ゴールド罫は削除したが、
+          「紺の面 + ゴールドのリング + 1.05 倍のスケール」という強調は CVR 要素なので残す。 */}
       {isRecommended && (
-        <div
-          className="absolute inset-0 pointer-events-none opacity-30 rounded-2xl overflow-hidden"
-          style={{
-            backgroundImage: 'repeating-linear-gradient(-45deg, transparent, transparent 24px, rgba(201,169,110,0.06) 24px, rgba(201,169,110,0.06) 25px)',
-          }}
-        />
-      )}
-
-      {/* おすすめリボンバッジ */}
-      {isRecommended && (
-        <>
-          <div className="absolute -top-4 left-1/2 -translate-x-1/2 z-10">
-            <div
-              className="text-white text-xs font-bold px-5 py-1.5 rounded-full shadow-lg tracking-wider"
-              style={{
-                background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
-              }}
-            >
-              ⭐ 最人気プラン
-            </div>
+        <div className="absolute -top-4 left-1/2 -translate-x-1/2 z-10">
+          <div
+            className="text-[#1A2744] text-xs font-bold px-5 py-1.5 rounded-full tracking-wider"
+            style={{
+              background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
+            }}
+          >
+            最人気プラン
           </div>
-          {/* 上部ゴールドライン */}
-          <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-[#C9A96E] to-transparent" />
-        </>
+        </div>
       )}
 
       <div className={`relative z-10 mb-6 ${isRecommended ? 'mt-6' : 'mt-0'}`}>

@@ -24,11 +24,8 @@ export function Safety() {
               whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.5, delay: i * 0.08 }}
-              className="relative bg-[#FAFAF8] rounded-2xl border border-[#E5E7EB] p-6 hover:border-[#C9A96E]/40 hover:shadow-md transition-all duration-300"
+              className="relative bg-[#FAFAF8] rounded-2xl border border-[#E5E7EB] p-6 hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
-              {/* 上部ゴールドライン */}
-              <div className="absolute top-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-[#C9A96E]/60 to-transparent" />
-
               <div
                 className="w-12 h-12 rounded-full flex items-center justify-center mb-4 text-xl"
                 style={{
