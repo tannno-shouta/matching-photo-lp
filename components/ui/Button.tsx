@@ -39,24 +39,16 @@ export function Button({
   external = false,
   pulse = false,
 }: ButtonProps) {
-  const baseClass = `inline-flex items-center justify-center gap-2 transition-all duration-200 cursor-pointer ${variantStyles[variant]} ${sizeStyles[size]} ${className}`;
+    // transition-all はレイアウト系プロパティまで監視してしまうので、動かす対象だけを明示する。
+  // box-shadow は意図的に外す: ここに含めるとフォーカスリングが 200ms かけてフェードインし、
+  // キーボード操作の即応性が落ちる（本体の box-shadow はフォーカスリング専用）。
+  // pulse は CSS (.cta-pulse の疑似要素) 側で鳴らす。
+  const baseClass = `inline-flex items-center justify-center gap-2 transition-[background-color,color,border-color] duration-200 cursor-pointer ${variantStyles[variant]} ${sizeStyles[size]} ${pulse ? 'cta-pulse' : ''} ${className}`;
 
   const motionProps = {
     whileHover: { scale: 1.03 },
     whileTap: { scale: 0.97 },
   };
-
-  const pulseAnimation = pulse
-    ? {
-        animate: {
-          boxShadow: [
-            '0 0 0 0 rgba(6, 199, 85, 0.4)',
-            '0 0 0 12px rgba(6, 199, 85, 0)',
-          ],
-        },
-        transition: { duration: 1.5, repeat: Infinity },
-      }
-    : {};
 
   if (href) {
     if (external) {
@@ -67,14 +59,13 @@ export function Button({
           rel="noopener noreferrer"
           className={baseClass}
           {...motionProps}
-          {...pulseAnimation}
         >
           {children}
         </motion.a>
       );
     }
     return (
-      <motion.div {...motionProps} {...pulseAnimation}>
+      <motion.div {...motionProps}>
         <Link href={href} className={baseClass}>
           {children}
         </Link>
@@ -83,7 +74,7 @@ export function Button({
   }
 
   return (
-    <motion.button onClick={onClick} className={baseClass} {...motionProps} {...pulseAnimation}>
+    <motion.button onClick={onClick} className={baseClass} {...motionProps}>
       {children}
     </motion.button>
   );
