@@ -77,9 +77,9 @@ export function Testimonials() {
           </div>
         </div>
 
-        <p className="text-center text-white/40 text-xs mt-3 lg:hidden">← 横にスクロールできます →</p>
+        <p className="text-center text-white/65 text-xs mt-3 lg:hidden">← 横にスクロールできます →</p>
 
-        <p className="text-center text-white/40 text-[11px] mt-8 leading-relaxed">
+        <p className="text-center text-white/65 text-[11px] mt-8 leading-relaxed">
           ※ 掲載内容は個人の感想であり、効果や成果を保証するものではありません。
         </p>
       </div>

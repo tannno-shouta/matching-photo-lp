@@ -58,8 +58,15 @@ export function FAQAccordion({ items }: FAQAccordionProps) {
             animate={{
               height: openIndex === i ? 'auto' : 0,
               opacity: openIndex === i ? 1 : 0,
+              // height:0 / opacity:0 は見た目を畳むだけで支援技術からは読めてしまう。
+              // visibility を畳んで初めて読み上げから外れる（展開時は即 visible に戻す）。
+              visibility: openIndex === i ? 'visible' : 'hidden',
             }}
-            transition={{ duration: 0.3, ease: 'easeInOut' }}
+            transition={{
+              duration: 0.3,
+              ease: 'easeInOut',
+              visibility: { delay: openIndex === i ? 0 : 0.3 },
+            }}
             className="overflow-hidden"
           >
             <div className="px-6 pb-5 flex gap-3">

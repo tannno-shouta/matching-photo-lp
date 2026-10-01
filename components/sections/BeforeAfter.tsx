@@ -52,7 +52,7 @@ export function BeforeAfter() {
             beforeAlt="撮影前：スマホ自撮り"
             afterAlt="撮影後：プロロケーション撮影"
           />
-          <p className="text-center text-white/40 text-xs mt-3 tracking-widest uppercase">
+          <p className="text-center text-white/65 text-xs mt-3 tracking-widest uppercase">
             ← drag to compare →
           </p>
         </motion.div>
@@ -99,7 +99,7 @@ export function BeforeAfter() {
               className="relative bg-white/8 border border-white/10 rounded-2xl p-4 overflow-hidden group hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
               <p className="text-[#C9A96E] text-[10px] font-bold mb-3 tracking-widest uppercase">{item.label}</p>
-              <p className="text-white/40 text-xs line-through mb-1">{item.before}</p>
+              <p className="text-white/65 text-xs line-through mb-1">{item.before}</p>
               <p
                 className="font-bold leading-none text-[#E8C97A] tabular-nums"
                 style={{ fontSize: 'clamp(1.25rem, 3vw, 1.75rem)' }}

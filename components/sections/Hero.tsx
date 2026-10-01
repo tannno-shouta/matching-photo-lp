@@ -97,7 +97,7 @@ export function Hero() {
         </motion.p>
         <motion.p
           variants={itemVariants}
-          className="text-base text-white/50 mb-10 tracking-wide"
+          className="text-base text-white/65 mb-10 tracking-wide"
         >
           福岡で、<strong className="text-white/70">&quot;撮る前の垢抜け&quot;</strong>までやるから、写真1枚で出会いが変わる。
         </motion.p>
@@ -127,7 +127,7 @@ export function Hero() {
         </motion.div>
 
         {/* マイクロコピー */}
-        <motion.p variants={itemVariants} className="text-white/40 text-xs -mt-8 mb-4 text-center">
+        <motion.p variants={itemVariants} className="text-white/65 text-xs -mt-8 mb-4 text-center">
           返信24h ・ 相談無料 ・ 全プラン&quot;垢抜け&quot;サポート標準装備
         </motion.p>
 

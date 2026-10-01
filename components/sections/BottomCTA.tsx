@@ -53,7 +53,7 @@ export function BottomCTA() {
             <strong className="text-white">&quot;撮る前の垢抜け&quot;から整える</strong>から、写真1枚で出会いの入口が変わる。
           </p>
 
-          <p className="text-white/40 text-sm mb-10 tracking-wide">
+          <p className="text-white/65 text-sm mb-10 tracking-wide">
             ご返信は<strong className="text-white/60">24時間以内</strong>にお送りします
           </p>
 
@@ -67,7 +67,7 @@ export function BottomCTA() {
           </div>
 
           {/* 安心感 */}
-          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-10 text-sm text-white/50">
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-10 text-sm text-white/65">
             {TRUST_ITEMS.map((item, i) => (
               <span key={i} className="hover:text-white/70 transition-colors duration-200">{item}</span>
             ))}

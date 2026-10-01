@@ -23,7 +23,7 @@ export function Footer() {
             プライバシーポリシー
           </Link>
         </div>
-        <p className="text-xs text-white/40">© {new Date().getFullYear()} {SERVICE_NAME}. All rights reserved.</p>
+        <p className="text-xs text-white/65">© {new Date().getFullYear()} {SERVICE_NAME}. All rights reserved.</p>
       </div>
     </footer>
   );
