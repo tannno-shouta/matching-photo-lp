@@ -148,7 +148,7 @@ export function Reason() {
                     <p className="text-[#6B7280] font-bold">{row.general}</p>
                   </div>
                   <div>
-                    <p className="text-[#C9A96E] mb-1">当サービス</p>
+                    <p className="text-[#856A38] mb-1">当サービス</p>
                     <p className="text-[#1A2744] font-bold">{row.ours}</p>
                   </div>
                 </div>
