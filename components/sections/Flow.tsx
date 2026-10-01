@@ -50,10 +50,10 @@ export function Flow() {
             {FLOW_STEPS.map((step, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, x: -24 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
                 viewport={{ once: true, margin: '-60px' }}
-                transition={{ duration: 0.5, delay: i * 0.15 }}
+                transition={{ duration: 0.5, delay: i * 0.06 }}
                 className="flex gap-5 sm:gap-6 relative"
               >
                 {/* ステップバッジ */}
@@ -89,10 +89,10 @@ export function Flow() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.6 }}
+          transition={{ duration: 0.4, delay: 0.6 }}
           className="text-center mt-12"
         >
           <p className="text-[#6B7280] text-sm mb-6">

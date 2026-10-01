@@ -32,8 +32,8 @@ export function PhotographerComparison() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6 mb-12">
           {/* 左：プロカメラマン */}
           <motion.div
-            initial={shouldReduceMotion ? false : { opacity: 0, x: -20 }}
-            whileInView={shouldReduceMotion ? undefined : { opacity: 1, x: 0 }}
+            initial={shouldReduceMotion ? false : { opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.6 }}
             className="relative bg-white border border-[#E5E7EB] rounded-2xl p-6 sm:p-7 opacity-[0.92]"
@@ -83,10 +83,10 @@ export function PhotographerComparison() {
 
           {/* 右：アプリ専門カメラマン */}
           <motion.div
-            initial={shouldReduceMotion ? false : { opacity: 0, x: 20 }}
-            whileInView={shouldReduceMotion ? undefined : { opacity: 1, x: 0 }}
+            initial={shouldReduceMotion ? false : { opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.6, delay: 0.1 }}
+            transition={{ duration: 0.4, delay: 0.1 }}
             className="relative bg-white border-2 border-[#C9A96E] rounded-2xl p-6 sm:p-7"
           >
             {/* チェックのバッジ */}
@@ -135,8 +135,8 @@ export function PhotographerComparison() {
 
         {/* 理由ハイライト：なぜ"友達感"が効くのか */}
         <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+          initial={shouldReduceMotion ? false : { opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6 }}
           className="relative max-w-3xl mx-auto"

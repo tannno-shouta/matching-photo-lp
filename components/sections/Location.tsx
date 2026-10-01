@@ -18,10 +18,10 @@ export function Location() {
           {LOCATIONS.map((loc, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.12 }}
+              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E5E7EB] group"
             >
               <div className="relative h-56 sm:h-[260px] bg-gradient-to-br from-[#1A2744] to-[#243560]">
@@ -53,7 +53,7 @@ export function Location() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.5 }}
+          transition={{ duration: 0.4, delay: 0.5 }}
           className="text-center text-[#6B7280] text-sm mt-8"
         >
           上記以外のスポットもご相談ください。あなたの「好み女性像」に合わせた最適な場所を一緒に設計します。

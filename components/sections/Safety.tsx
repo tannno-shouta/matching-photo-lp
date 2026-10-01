@@ -1,12 +1,7 @@
-'use client';
-
-import { motion, useReducedMotion } from 'framer-motion';
 import { SAFETY_POINTS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 
 export function Safety() {
-  const shouldReduceMotion = useReducedMotion();
-
   return (
     <section id="safety" className="py-20 px-4 bg-white">
       <div className="max-w-5xl mx-auto">
@@ -16,13 +11,9 @@ export function Safety() {
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {SAFETY_POINTS.map((point, i) => (
-            <motion.div
+          {SAFETY_POINTS.map((point) => (
+            <div
               key={point.title}
-              initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
-              whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.08 }}
               className="relative bg-[#FAFAF8] rounded-2xl border border-[#E5E7EB] p-6 hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
               <div
@@ -39,20 +30,14 @@ export function Safety() {
               <h3 className="text-base font-bold text-[#1A2744] mb-2 leading-snug">
                 {point.title}
               </h3>
-              <p className="text-sm text-[#6B7280] leading-relaxed">{point.description}</p>
-            </motion.div>
+              <p className="text-sm text-[#5B6472] leading-relaxed">{point.description}</p>
+            </div>
           ))}
         </div>
 
-        <motion.p
-          initial={shouldReduceMotion ? false : { opacity: 0 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-center text-[#6B7280] text-xs mt-8"
-        >
+        <p className="text-center text-[#5B6472] text-xs mt-8">
           ※ キャンセル規定・個人情報の詳細はLINEでのご相談時にご説明いたします。
-        </motion.p>
+        </p>
       </div>
     </section>
   );

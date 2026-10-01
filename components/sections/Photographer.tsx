@@ -36,10 +36,10 @@ function PhotographerCard({
 
   return (
     <motion.article
-      initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
-      whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+      initial={shouldReduceMotion ? false : { opacity: 0 }}
+      whileInView={{ opacity: 1 }}
       viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.6, delay: index * 0.1 }}
+      transition={{ duration: 0.4, delay: index * 0.1 }}
       className="relative bg-white rounded-2xl border border-[#E5E7EB] overflow-hidden hover:border-[#C9A96E]/40 transition-colors duration-300 flex flex-col"
     >
       {/* 顔写真エリア */}

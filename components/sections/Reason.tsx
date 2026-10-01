@@ -38,9 +38,9 @@ export function Reason() {
             <motion.div
               key={i}
               initial={{ opacity: 0, x: i % 2 === 0 ? -40 : 40, scale: 0.98 }}
-              whileInView={{ opacity: 1, x: 0, scale: 1 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true, margin: '-80px' }}
-              transition={{ duration: 0.6, delay: i * 0.1 }}
+              transition={{ duration: 0.4, delay: i * 0.06 }}
               className="relative flex gap-0 bg-white rounded-2xl border border-[#E5E7EB] overflow-hidden hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
               {/* 大きな番号 */}
@@ -75,8 +75,8 @@ export function Reason() {
 
         {/* 他カメラマンとの違い 対比表 */}
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6 }}
           className="mt-16"

@@ -17,8 +17,8 @@ export function WhyPhotosMatter() {
 
         {/* 4つの根拠グリッド — カード群は一括フェードに軽量化 */}
         <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+          initial={shouldReduceMotion ? false : { opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.5 }}
           className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-14"
@@ -42,8 +42,8 @@ export function WhyPhotosMatter() {
 
         {/* チェックリスト */}
         <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+          initial={shouldReduceMotion ? false : { opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6 }}
           className="relative bg-[#1A2744] rounded-2xl p-6 sm:p-8 overflow-hidden"
@@ -74,9 +74,9 @@ export function WhyPhotosMatter() {
         {/* 着地コピー */}
         <motion.p
           initial={shouldReduceMotion ? false : { opacity: 0 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.3 }}
+          transition={{ duration: 0.4, delay: 0.3 }}
           className="text-center text-[#1A2744] mt-10 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto"
         >
           撮影技術だけでは足りない。

@@ -23,8 +23,8 @@ export function BottomCTA() {
 
       <div className="relative z-10 max-w-3xl mx-auto text-center text-white">
         <motion.div
-          initial={{ opacity: 0, scale: 1.02, y: 16 }}
-          whileInView={{ opacity: 1, scale: 1, y: 0 }}
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.7 }}
         >

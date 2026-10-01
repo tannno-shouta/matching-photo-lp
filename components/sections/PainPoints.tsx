@@ -20,10 +20,10 @@ export function PainPoints() {
           {PAIN_POINTS.map((point, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.15 }}
+              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="relative bg-[#1A2744]/5 border border-[#1A2744]/20 rounded-2xl p-5 overflow-hidden"
             >
               {/* NG バッジ */}
@@ -45,8 +45,8 @@ export function PainPoints() {
 
         {/* 橋渡し区切り */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6 }}
           className="relative text-center mb-12"
@@ -70,10 +70,10 @@ export function PainPoints() {
           {MATCH_POINTS.map((point, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
               viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.15 }}
+              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="relative bg-[#C9A96E]/8 border border-[#C9A96E]/30 rounded-2xl p-5 overflow-hidden"
             >
               {/* OK バッジ */}
@@ -97,7 +97,7 @@ export function PainPoints() {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.5 }}
+          transition={{ duration: 0.4, delay: 0.5 }}
           className="text-center text-[#6B7280] mt-10 text-sm"
         >
           「作りすぎない、でもちゃんとした写真」が最も反応される ──

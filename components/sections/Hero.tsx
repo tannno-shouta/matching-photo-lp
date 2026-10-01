@@ -5,14 +5,15 @@ import { useEffect, useState } from 'react';
 import { Button } from '../ui/Button';
 import { LINE_URL, STATS } from '@/lib/constants';
 
+// 0.15 x 7 要素 = 1 秒以上かけて組み上がっていた。待たせずに全体を見せる
 const containerVariants: Variants = {
   hidden: {},
-  visible: { transition: { staggerChildren: 0.15 } },
+  visible: { transition: { staggerChildren: 0.08 } },
 };
 
 const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.7 } },
+  hidden: { opacity: 0, y: 16 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.16, 1, 0.3, 1] } },
 };
 
 export function Hero() {

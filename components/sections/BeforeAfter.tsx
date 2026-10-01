@@ -40,8 +40,8 @@ export function BeforeAfter() {
         />
 
         <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, scale: 0.97 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1, scale: 1 }}
+          initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.7 }}
           className="max-w-2xl mx-auto mb-10"
@@ -59,8 +59,8 @@ export function BeforeAfter() {
 
         {/* 変えたポイント — 偶然ではなく設計の結果であることを証明 */}
         <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+          initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.6 }}
           className="max-w-3xl mx-auto mb-12"
@@ -72,8 +72,8 @@ export function BeforeAfter() {
             {CHANGE_POINTS.map((point, i) => (
               <motion.div
                 key={point.label}
-                initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
-                whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+                initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.1 + i * 0.08 }}
                 className="relative bg-white/[0.06] border border-white/10 rounded-xl px-4 py-3.5 hover:border-[#C9A96E]/40 transition-colors duration-300"
@@ -92,8 +92,8 @@ export function BeforeAfter() {
           {METRICS.map((item, i) => (
             <motion.div
               key={i}
-              initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
-              whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+              initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className="relative bg-white/8 border border-white/10 rounded-2xl p-4 overflow-hidden group hover:border-[#C9A96E]/40 transition-colors duration-300"
