@@ -60,7 +60,7 @@ export function Reason() {
               {/* テキスト */}
               <div className="flex-1 py-6 pr-4">
                 <h3 className="text-lg font-bold text-[#1A2744] mb-2">{reason.title}</h3>
-                <p className="text-[#6B7280] leading-relaxed text-sm">{reason.description}</p>
+                <p className="text-[#5B6472] leading-relaxed text-sm">{reason.description}</p>
               </div>
 
               {/* SVGアイコン */}
@@ -87,7 +87,7 @@ export function Reason() {
           >
             他カメラマンとの違い
           </h3>
-          <p className="text-[#6B7280] text-sm text-center mb-8">
+          <p className="text-[#5B6472] text-sm text-center mb-8">
             撮影技術の先まで、当サービスにしかない価値を。
           </p>
 
@@ -118,7 +118,7 @@ export function Reason() {
                     >
                       {row.criterion}
                     </th>
-                    <td className="py-3 px-6 text-center text-[#6B7280] text-sm">{row.general}</td>
+                    <td className="py-3 px-6 text-center text-[#5B6472] text-sm">{row.general}</td>
                     <td className="py-3 px-6 text-center text-[#1A2744] font-bold text-sm">
                       {row.ours}
                     </td>
@@ -144,8 +144,8 @@ export function Reason() {
                 </p>
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div>
-                    <p className="text-[#6B7280] mb-1">一般撮影</p>
-                    <p className="text-[#6B7280] font-bold">{row.general}</p>
+                    <p className="text-[#5B6472] mb-1">一般撮影</p>
+                    <p className="text-[#5B6472] font-bold">{row.general}</p>
                   </div>
                   <div>
                     <p className="text-[#856A38] mb-1">当サービス</p>

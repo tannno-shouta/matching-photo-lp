@@ -53,7 +53,7 @@ export function PricingCard({
       )}
 
       <div className={`relative z-10 mb-6 ${isRecommended ? 'mt-6' : 'mt-0'}`}>
-        <p className={`text-xs font-bold tracking-widest uppercase mb-3 ${isRecommended ? 'text-[#C9A96E]' : 'text-[#6B7280]'}`}>
+        <p className={`text-xs font-bold tracking-widest uppercase mb-3 ${isRecommended ? 'text-[#C9A96E]' : 'text-[#5B6472]'}`}>
           {name}
         </p>
         <div className="flex items-end gap-1 mb-1">
@@ -62,9 +62,9 @@ export function PricingCard({
           >
             ¥{price.toLocaleString()}
           </span>
-          <span className={`text-sm mb-1 ${isRecommended ? 'text-white/60' : 'text-[#6B7280]'}`}>/回</span>
+          <span className={`text-sm mb-1 ${isRecommended ? 'text-white/60' : 'text-[#5B6472]'}`}>/回</span>
         </div>
-        <div className={`flex gap-4 text-xs ${isRecommended ? 'text-white/60' : 'text-[#6B7280]'}`}>
+        <div className={`flex gap-4 text-xs ${isRecommended ? 'text-white/60' : 'text-[#5B6472]'}`}>
           <span>所要時間 {duration}</span>
           <span>納品 {photos}枚</span>
         </div>
@@ -88,7 +88,7 @@ export function PricingCard({
             >
               <path d="M20 6 9 17l-5-5" />
             </svg>
-            <span className={isRecommended ? 'text-white/90' : 'text-[#6B7280]'}>{f}</span>
+            <span className={isRecommended ? 'text-white/90' : 'text-[#5B6472]'}>{f}</span>
           </li>
         ))}
       </ul>

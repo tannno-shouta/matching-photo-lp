@@ -81,7 +81,7 @@ export function Flow() {
                     Step {step.step}
                   </span>
                   <h3 className="font-bold text-[#1A2744] mb-1">{step.title}</h3>
-                  <p className="text-[#6B7280] text-sm leading-relaxed">{step.description}</p>
+                  <p className="text-[#5B6472] text-sm leading-relaxed">{step.description}</p>
                 </div>
               </motion.div>
             ))}
@@ -95,7 +95,7 @@ export function Flow() {
           transition={{ duration: 0.4, delay: 0.6 }}
           className="text-center mt-12"
         >
-          <p className="text-[#6B7280] text-sm mb-6">
+          <p className="text-[#5B6472] text-sm mb-6">
             まずはお気軽にLINEでご相談ください。<br />
             <strong className="text-[#1A2744]">24時間以内</strong>に返信します。
           </p>

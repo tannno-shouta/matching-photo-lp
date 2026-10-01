@@ -104,7 +104,7 @@ export function PainPoints() {
                 </div>
                 <div>
                   <p className="font-bold text-[#1A2744] text-sm mb-1">{point.title}</p>
-                  <p className="text-[#6B7280] text-sm leading-relaxed">{point.description}</p>
+                  <p className="text-[#5B6472] text-sm leading-relaxed">{point.description}</p>
                 </div>
               </div>
             </motion.div>
@@ -166,7 +166,7 @@ export function PainPoints() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4, delay: 0.5 }}
-          className="text-center text-[#6B7280] mt-10 text-sm"
+          className="text-center text-[#5B6472] mt-10 text-sm"
         >
           「作りすぎない、でもちゃんとした写真」が最も反応される ──
           <br className="sm:hidden" />

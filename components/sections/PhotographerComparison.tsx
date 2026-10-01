@@ -47,7 +47,7 @@ export function PhotographerComparison() {
             </div>
 
             {/* 意図的に弱く見せる側だが、#9CA3AF は 11px で 2.54:1 と読めないため #6B7280 に */}
-            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#6B7280] mb-2 mt-1">
+            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#5B6472] mb-2 mt-1">
               一般的なプロカメラマン
             </p>
             <h3
@@ -56,7 +56,7 @@ export function PhotographerComparison() {
             >
               プロの写真を<br />アプリに登録した場合
             </h3>
-            <p className="text-[#6B7280] text-sm leading-relaxed mb-5">
+            <p className="text-[#5B6472] text-sm leading-relaxed mb-5">
               撮影技術は確かに高い。けれど、彼らの土俵は"女性ポートレート"が中心。
               男性をマッチングアプリ用に撮るのは、実は専門外です。
             </p>

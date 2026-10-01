@@ -47,10 +47,10 @@ export function Pricing() {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="text-center mt-10 space-y-2"
         >
-          <p className="text-[#6B7280] text-sm">
+          <p className="text-[#5B6472] text-sm">
             ※ 価格はすべて税込みです。交通費は別途ご相談。
           </p>
-          <p className="text-[#6B7280] text-sm">
+          <p className="text-[#5B6472] text-sm">
             ※ 学割・リピーター割引あり。LINEでご相談ください。
           </p>
         </motion.div>

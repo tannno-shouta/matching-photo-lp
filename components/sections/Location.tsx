@@ -43,7 +43,7 @@ export function Location() {
               </div>
               <div className="p-5">
                 <h3 className="font-bold text-[#1A2744] text-lg mb-1">{loc.name}</h3>
-                <p className="text-[#6B7280] text-sm leading-relaxed">{loc.description}</p>
+                <p className="text-[#5B6472] text-sm leading-relaxed">{loc.description}</p>
               </div>
             </motion.div>
           ))}
@@ -54,7 +54,7 @@ export function Location() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4, delay: 0.5 }}
-          className="text-center text-[#6B7280] text-sm mt-8"
+          className="text-center text-[#5B6472] text-sm mt-8"
         >
           上記以外のスポットもご相談ください。あなたの「好み女性像」に合わせた最適な場所を一緒に設計します。
         </motion.p>

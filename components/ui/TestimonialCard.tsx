@@ -73,10 +73,10 @@ export function TestimonialCard({
         <div className="flex justify-between items-start">
           <div>
             <p className="font-bold text-[#1A2744] text-sm">{name}</p>
-            <p className="text-[#6B7280] text-xs">{app}</p>
+            <p className="text-[#5B6472] text-xs">{app}</p>
           </div>
           <div className="text-right">
-            <p className="text-[10px] text-[#6B7280] tracking-wide uppercase mb-1">Result</p>
+            <p className="text-[10px] text-[#5B6472] tracking-wide uppercase mb-1">Result</p>
             <p className="text-xs font-bold text-[#05702F]">
               {before} → {after}
             </p>

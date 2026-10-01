@@ -35,7 +35,7 @@ export function WhyPhotosMatter() {
                 {point.value}
               </p>
               <p className="text-sm font-bold text-[#1A2744] mb-2">{point.label}</p>
-              <p className="text-xs text-[#6B7280] leading-relaxed">{point.detail}</p>
+              <p className="text-xs text-[#5B6472] leading-relaxed">{point.detail}</p>
             </div>
           ))}
         </motion.div>

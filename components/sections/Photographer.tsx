@@ -77,7 +77,7 @@ function PhotographerCard({
           >
             {name}
           </h3>
-          <p className="text-sm text-[#6B7280] mt-1">{role}</p>
+          <p className="text-sm text-[#5B6472] mt-1">{role}</p>
         </div>
 
         {/* 経歴リスト */}
@@ -121,7 +121,7 @@ function PhotographerCard({
             >
               &ldquo;
             </span>
-            <p className="text-sm text-[#6B7280] italic leading-relaxed">{message}</p>
+            <p className="text-sm text-[#5B6472] italic leading-relaxed">{message}</p>
           </blockquote>
         )}
 
