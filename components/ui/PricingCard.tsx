@@ -27,14 +27,14 @@ export function PricingCard({
 }: PricingCardProps) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 32, rotate: isRecommended ? 0 : index === 0 ? 0.5 : -0.5 }}
-      whileInView={{ opacity: 1, y: 0, rotate: 0 }}
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.5, delay: index * 0.15 }}
+      transition={{ duration: 0.5, delay: index * 0.06 }}
       className={`relative rounded-2xl p-6 flex flex-col ${
         isRecommended
           ? 'bg-[#1A2744] text-white shadow-2xl scale-105 ring-2 ring-[#C9A96E]'
-          : 'bg-white text-[#1A1A1A] shadow-md border border-[#E5E7EB] hover:border-[#C9A96E]/30 hover:shadow-lg transition-all duration-300'
+          : 'bg-white text-[#1A1A1A] shadow-md border border-[#E5E7EB] hover:border-[#C9A96E]/30 hover:shadow-lg transition-[border-color,box-shadow] duration-300'
       }`}
     >
       {/* おすすめリボンバッジ。背景の diagonal パターンと上部ゴールド罫は削除したが、
@@ -73,12 +73,21 @@ export function PricingCard({
       <ul className="relative z-10 flex-1 space-y-2.5 mb-8">
         {features.map((f, i) => (
           <li key={i} className="flex items-start gap-2 text-sm">
-            <span
+            <svg
               aria-hidden="true"
-              className={`font-bold mt-0.5 flex-shrink-0 ${isRecommended ? 'text-[#C9A96E]' : 'text-[#856A38]'}`}
+              focusable="false"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className={`mt-1 flex-shrink-0 ${isRecommended ? 'text-[#C9A96E]' : 'text-[#856A38]'}`}
             >
-              ✓
-            </span>
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
             <span className={isRecommended ? 'text-white/90' : 'text-[#6B7280]'}>{f}</span>
           </li>
         ))}

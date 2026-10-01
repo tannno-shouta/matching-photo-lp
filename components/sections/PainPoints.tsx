@@ -4,6 +4,74 @@ import { motion } from 'framer-motion';
 import { MATCH_POINTS, PAIN_POINTS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 
+// 絵文字は OS ごとに字形も色も変わるうえ、線の太さが周囲の SVG と揃わない。
+// constants.ts 側の絵文字をキーにして線画に差し替える（コピーには手を触れない）。
+const ICONS: Record<string, React.ReactNode> = {
+  // スマホの自撮り
+  '📱': (
+    <>
+      <rect x="7" y="2.5" width="10" height="19" rx="2.5" />
+      <path d="M11 18.5h2" />
+    </>
+  ),
+  // 就活・証明写真のキメすぎ
+  '👔': (
+    <>
+      <path d="M6 21v-2.2a3 3 0 0 1 1.9-2.8L10 15l2 2 2-2 2.1.9a3 3 0 0 1 1.9 2.8V21" />
+      <path d="M9 3.5h6l-1 4-2 1.6L10 7.5z" />
+    </>
+  ),
+  // 鏡越しの全身写真
+  '🪞': (
+    <>
+      <rect x="5" y="2.5" width="14" height="19" rx="7" />
+      <path d="M9.5 7.5c-1 1.2-1.4 2.6-1.3 4.2" />
+    </>
+  ),
+  // 清潔感
+  '✨': (
+    <>
+      <path d="M12 3.5 13.4 8 18 9.4 13.4 10.8 12 15.3 10.6 10.8 6 9.4 10.6 8z" />
+      <path d="M17.5 15.5l.7 2.1 2.1.7-2.1.7-.7 2.1-.7-2.1-2.1-.7 2.1-.7z" />
+    </>
+  ),
+  // 自然体
+  '📸': (
+    <>
+      <path d="M21 19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3l1.5-2.5h5L16 7h3a2 2 0 0 1 2 2z" />
+      <circle cx="12" cy="13" r="3.2" />
+    </>
+  ),
+  // ロケーション
+  '☕': (
+    <>
+      <path d="M12 21s6.5-5.4 6.5-10a6.5 6.5 0 1 0-13 0C5.5 15.6 12 21 12 21z" />
+      <circle cx="12" cy="10.5" r="2.4" />
+    </>
+  ),
+};
+
+function PointIcon({ emoji }: { emoji: string }) {
+  const paths = ICONS[emoji];
+  if (!paths) return <span aria-hidden="true">{emoji}</span>;
+  return (
+    <svg
+      aria-hidden="true"
+      focusable="false"
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      {paths}
+    </svg>
+  );
+}
+
 export function PainPoints() {
   return (
     <section className="py-20 px-4 bg-white" id="pain">
@@ -31,8 +99,8 @@ export function PainPoints() {
                 NG
               </div>
               <div className="flex items-start gap-3 pr-8">
-                <div className="w-10 h-10 bg-[#1A2744]/10 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
-                  {point.icon}
+                <div className="w-10 h-10 bg-[#1A2744]/8 rounded-full flex items-center justify-center flex-shrink-0 text-[#1A2744]">
+                  <PointIcon emoji={point.icon} />
                 </div>
                 <div>
                   <p className="font-bold text-[#1A2744] text-sm mb-1">{point.title}</p>
@@ -84,8 +152,8 @@ export function PainPoints() {
                 OK
               </div>
               <div className="flex items-start gap-3 pr-8">
-                <div className="w-10 h-10 bg-[#C9A96E]/15 rounded-full flex items-center justify-center flex-shrink-0 text-xl">
-                  {point.icon}
+                <div className="w-10 h-10 bg-[#C9A96E]/15 rounded-full flex items-center justify-center flex-shrink-0 text-[#856A38]">
+                  <PointIcon emoji={point.icon} />
                 </div>
                 <p className="text-[#1A1A1A] text-sm leading-relaxed font-medium">{point.text}</p>
               </div>

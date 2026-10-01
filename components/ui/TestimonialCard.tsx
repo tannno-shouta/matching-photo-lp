@@ -19,11 +19,11 @@ export function TestimonialCard({
 
   return (
     <motion.div
-      initial={shouldReduceMotion ? false : { opacity: 0, x: 32 }}
-      whileInView={{ opacity: 1, x: 0 }}
+      initial={shouldReduceMotion ? false : { opacity: 0 }}
+      whileInView={{ opacity: 1 }}
       viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.5, delay: index * 0.1 }}
-      className="relative bg-white rounded-2xl p-6 shadow-md border border-[#E5E7EB] min-w-[300px] max-w-[360px] flex-shrink-0 lg:min-w-0 lg:max-w-none lg:flex-shrink lg:w-full overflow-hidden hover:border-[#C9A96E]/40 hover:shadow-lg transition-all duration-300"
+      transition={{ duration: 0.5, delay: index * 0.06 }}
+      className="relative bg-white rounded-2xl p-6 shadow-md border border-[#E5E7EB] min-w-[300px] max-w-[360px] flex-shrink-0 lg:min-w-0 lg:max-w-none lg:flex-shrink lg:w-full overflow-hidden hover:border-[#C9A96E]/40 hover:shadow-lg transition-[border-color,box-shadow] duration-300"
     >
       {/* 装飾クォート */}
       <div
@@ -41,9 +41,18 @@ export function TestimonialCard({
 
       <div className="flex gap-0.5 mb-3" role="img" aria-label={`5段階中 ${rating}`}>
         {Array.from({ length: rating }).map((_, i) => (
-          <span key={i} aria-hidden="true" className="text-[#856A38] text-base">
-            ★
-          </span>
+          <svg
+            key={i}
+            aria-hidden="true"
+            focusable="false"
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            className="text-[#C9A96E]"
+          >
+            <path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z" />
+          </svg>
         ))}
       </div>
 

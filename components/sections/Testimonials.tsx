@@ -33,7 +33,7 @@ export function Testimonials() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.5, delay: i * 0.06 }}
-              className="bg-white/8 rounded-2xl p-5 text-center border border-white/10 hover:border-[#C9A96E]/40 hover:shadow-md transition-all duration-300"
+              className="bg-white/8 rounded-2xl p-5 text-center border border-white/10 hover:border-[#C9A96E]/40 hover:shadow-md transition-[border-color,box-shadow] duration-300"
             >
               <p className="text-3xl font-bold text-[#E8C97A] tabular-nums">
                 {stat.suffix.includes('倍') ? stat.value.toFixed(1) : stat.value}

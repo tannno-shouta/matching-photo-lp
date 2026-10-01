@@ -26,7 +26,7 @@ export function WhyPhotosMatter() {
           {PHOTO_MATTERS_POINTS.map((point, i) => (
             <div
               key={i}
-              className="relative bg-white border border-[#E5E7EB] rounded-2xl p-5 hover:border-[#C9A96E]/40 hover:shadow-md transition-all duration-300"
+              className="relative bg-white border border-[#E5E7EB] rounded-2xl p-5 hover:border-[#C9A96E]/40 hover:shadow-md transition-[border-color,box-shadow] duration-300"
             >
               <p
                 className="text-3xl md:text-4xl font-bold mb-2 leading-none text-[#856A38] tabular-nums"

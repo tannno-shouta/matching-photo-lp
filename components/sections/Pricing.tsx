@@ -30,7 +30,6 @@ export function Pricing() {
               background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
             }}
           >
-            <span className="text-sm">✨</span>
             全プラン「垢抜け」サポート標準装備
           </span>
         </motion.div>

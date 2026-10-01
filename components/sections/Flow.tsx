@@ -76,7 +76,7 @@ export function Flow() {
                   </div>
                 </div>
 
-                <div className="bg-[#FAFAF8] rounded-2xl p-5 flex-1 border border-[#E5E7EB] hover:border-[#C9A96E]/30 hover:shadow-sm transition-all duration-300">
+                <div className="bg-[#FAFAF8] rounded-2xl p-5 flex-1 border border-[#E5E7EB] hover:border-[#C9A96E]/30 hover:shadow-sm transition-[border-color,box-shadow] duration-300">
                   <span className="text-[#856A38] font-bold text-xs tracking-widest uppercase block mb-2">
                     Step {step.step}
                   </span>

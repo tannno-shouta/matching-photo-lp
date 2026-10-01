@@ -105,7 +105,21 @@ export function Hero() {
         {/* CTA */}
         <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
           <Button href={LINE_URL} external variant="cta" size="lg" pulse>
-            <span className="text-xl">💬</span> LINEで無料相談する
+            <svg
+              aria-hidden="true"
+              focusable="false"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            LINEで無料相談する
           </Button>
           <Button href="#pricing" variant="outline" size="lg" className="border-white/40 text-white hover:bg-white hover:text-[#1A2744] backdrop-blur-sm">
             料金を見る
