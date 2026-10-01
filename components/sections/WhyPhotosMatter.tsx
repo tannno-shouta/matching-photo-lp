@@ -30,14 +30,8 @@ export function WhyPhotosMatter() {
               className="relative bg-white border border-[#E5E7EB] rounded-2xl p-5 hover:border-[#C9A96E]/40 hover:shadow-md transition-all duration-300"
             >
               <p
-                className="text-3xl md:text-4xl font-bold mb-2 leading-none"
-                style={{
-                  fontFamily: 'var(--font-heading)',
-                  background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                }}
+                className="text-3xl md:text-4xl font-bold mb-2 leading-none text-accent-ink tabular-nums"
+                style={{ fontFamily: 'var(--font-heading)' }}
               >
                 {point.value}
               </p>
@@ -99,7 +93,7 @@ export function WhyPhotosMatter() {
           <br />
           <strong>「撮る前の垢抜け」までやって、はじめて9割が機能する。</strong>
           <br />
-          しかも<strong className="text-[#C9A96E]">「誰に刺さるか」まで設計して</strong>、はじめて好みの女性に届く。
+          しかも<strong className="text-accent-ink">「誰に刺さるか」まで設計して</strong>、はじめて好みの女性に届く。
         </motion.p>
       </div>
     </section>

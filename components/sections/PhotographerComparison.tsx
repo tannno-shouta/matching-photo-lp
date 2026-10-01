@@ -50,7 +50,8 @@ export function PhotographerComparison() {
               アプリでは惜しい
             </div>
 
-            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#9CA3AF] mb-2 mt-1">
+            {/* 意図的に弱く見せる側だが、#9CA3AF は 11px で 2.54:1 と読めないため #6B7280 に */}
+            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#6B7280] mb-2 mt-1">
               一般的なプロカメラマン
             </p>
             <h3
@@ -103,7 +104,7 @@ export function PhotographerComparison() {
               アプリで結果が出る
             </div>
 
-            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#C9A96E] mb-2 mt-1">
+            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-accent-ink mb-2 mt-1">
               アプリ専門カメラマン
             </p>
             <h3

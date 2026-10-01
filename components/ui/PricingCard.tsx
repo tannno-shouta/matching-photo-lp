@@ -72,13 +72,7 @@ export function PricingCard({
         </p>
         <div className="flex items-end gap-1 mb-1">
           <span
-            className={`text-4xl font-bold ${isRecommended ? '' : 'text-[#1A2744]'}`}
-            style={isRecommended ? {
-              background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-            } : {}}
+            className={`text-4xl font-bold tabular-nums ${isRecommended ? 'text-[#E8C97A]' : 'text-[#1A2744]'}`}
           >
             ¥{price.toLocaleString()}
           </span>
@@ -93,7 +87,12 @@ export function PricingCard({
       <ul className="relative z-10 flex-1 space-y-2.5 mb-8">
         {features.map((f, i) => (
           <li key={i} className="flex items-start gap-2 text-sm">
-            <span className="text-[#C9A96E] font-bold mt-0.5 flex-shrink-0">✓</span>
+            <span
+              aria-hidden="true"
+              className={`font-bold mt-0.5 flex-shrink-0 ${isRecommended ? 'text-[#C9A96E]' : 'text-accent-ink'}`}
+            >
+              ✓
+            </span>
             <span className={isRecommended ? 'text-white/90' : 'text-[#6B7280]'}>{f}</span>
           </li>
         ))}

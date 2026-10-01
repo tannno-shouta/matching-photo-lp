@@ -32,13 +32,16 @@ export function FAQAccordion({ items }: FAQAccordionProps) {
             aria-expanded={openIndex === i}
           >
             <div className="flex items-start gap-3">
-              <span className="text-[#C9A96E] font-bold text-lg leading-none mt-0.5">Q</span>
+              <span aria-hidden="true" className="text-accent-ink font-bold text-lg leading-none mt-0.5">
+                Q
+              </span>
               <span className="font-bold text-[#1A2744] text-base">{item.question}</span>
             </div>
             <motion.span
+              aria-hidden="true"
               animate={{ rotate: openIndex === i ? 45 : 0 }}
               transition={{ duration: 0.2 }}
-              className="text-[#C9A96E] text-2xl font-light flex-shrink-0"
+              className="text-accent-ink text-2xl font-light flex-shrink-0"
             >
               +
             </motion.span>
@@ -55,7 +58,9 @@ export function FAQAccordion({ items }: FAQAccordionProps) {
             className="overflow-hidden"
           >
             <div className="px-6 pb-5 flex gap-3">
-              <span className="text-[#06C755] font-bold text-lg leading-none mt-0.5 flex-shrink-0">A</span>
+              <span aria-hidden="true" className="text-cta-ink font-bold text-lg leading-none mt-0.5 flex-shrink-0">
+                A
+              </span>
               <p className="text-[#6B7280] leading-relaxed">{item.answer}</p>
             </div>
           </motion.div>

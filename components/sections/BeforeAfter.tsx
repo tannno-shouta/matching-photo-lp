@@ -114,14 +114,8 @@ export function BeforeAfter() {
               <p className="text-[#C9A96E] text-[10px] font-bold mb-3 tracking-widest uppercase">{item.label}</p>
               <p className="text-white/40 text-xs line-through mb-1">{item.before}</p>
               <p
-                className="font-bold leading-none"
-                style={{
-                  fontSize: 'clamp(1.25rem, 3vw, 1.75rem)',
-                  background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 100%)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                }}
+                className="font-bold leading-none text-[#E8C97A] tabular-nums"
+                style={{ fontSize: 'clamp(1.25rem, 3vw, 1.75rem)' }}
               >
                 {item.after}
               </p>

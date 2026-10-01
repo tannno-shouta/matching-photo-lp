@@ -68,9 +68,9 @@ export function Flow() {
                   >
                     {STEP_ICON_MAP[step.icon] ?? step.icon}
                   </div>
-                  {/* ステップ番号 */}
+                  {/* ステップ番号。ゴールド面の上の白文字は 2.2:1 しかないため、文字は紺に置く */}
                   <div
-                    className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold text-white"
+                    className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold text-[#1A2744]"
                     style={{ background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 100%)' }}
                   >
                     {step.step}
@@ -78,7 +78,7 @@ export function Flow() {
                 </div>
 
                 <div className="bg-[#FAFAF8] rounded-2xl p-5 flex-1 border border-[#E5E7EB] hover:border-[#C9A96E]/30 hover:shadow-sm transition-all duration-300">
-                  <span className="text-[#C9A96E] font-bold text-xs tracking-widest uppercase block mb-2">
+                  <span className="text-accent-ink font-bold text-xs tracking-widest uppercase block mb-2">
                     Step {step.step}
                   </span>
                   <h3 className="font-bold text-[#1A2744] mb-1">{step.title}</h3>

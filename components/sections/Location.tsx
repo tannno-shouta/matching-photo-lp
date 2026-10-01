@@ -36,7 +36,8 @@ export function Location() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#1A2744]/60 to-transparent" />
                 <div className="absolute bottom-4 left-4">
-                  <span className="bg-[#C9A96E] text-white text-xs font-bold px-3 py-1 rounded-full">
+                  {/* ゴールド面の上の白文字は 2.25:1。面はブランド色のまま、文字だけ紺に置く */}
+                  <span className="bg-[#C9A96E] text-[#1A2744] text-xs font-bold px-3 py-1 rounded-full">
                     {loc.mood}
                   </span>
                 </div>

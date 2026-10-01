@@ -29,7 +29,9 @@ export function SectionHeading({
     >
       {eyebrow && (
         <p
-          className="text-[#C9A96E] font-semibold tracking-widest text-sm uppercase mb-3"
+          className={`font-semibold tracking-widest text-sm uppercase mb-3 ${
+            light ? 'text-[#C9A96E]' : 'text-accent-ink'
+          }`}
           style={{ fontFamily: 'var(--font-display)' }}
         >
           {eyebrow}

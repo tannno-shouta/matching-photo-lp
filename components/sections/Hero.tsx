@@ -105,29 +105,9 @@ export function Hero() {
           style={{ fontFamily: 'var(--font-heading)' }}
         >
           マッチングは、
-          <span
-            style={{
-              background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-            }}
-          >
-            写真が9割。
-          </span>
+          <span className="text-[#E8C97A]">写真が9割。</span>
           <br />
-          福岡で
-          <span
-            style={{
-              background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-            }}
-          >
-            垢抜けて
-          </span>
-          、<br />
+          福岡で<span className="text-[#E8C97A]">垢抜けて</span>、<br />
           最高の1枚を。
         </motion.h1>
 
@@ -170,12 +150,7 @@ export function Hero() {
               key={stat.label}
               className="bg-white/8 backdrop-blur-sm border border-white/15 rounded-xl px-4 py-3 hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
-              <p className="text-2xl font-bold" style={{
-                background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 100%)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                backgroundClip: 'text',
-              }}>
+              <p className="text-2xl font-bold text-[#E8C97A] tabular-nums">
                 <AnimatedCounter
                   value={stat.value}
                   suffix={stat.suffix}

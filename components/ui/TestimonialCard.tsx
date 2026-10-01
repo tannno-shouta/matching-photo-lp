@@ -42,9 +42,11 @@ export function TestimonialCard({
       {/* 上部ゴールドライン */}
       <div className="absolute top-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-[#C9A96E]/40 to-transparent" />
 
-      <div className="flex gap-0.5 mb-3">
+      <div className="flex gap-0.5 mb-3" role="img" aria-label={`5段階中 ${rating}`}>
         {Array.from({ length: rating }).map((_, i) => (
-          <span key={i} className="text-[#C9A96E] text-base">★</span>
+          <span key={i} aria-hidden="true" className="text-accent-ink text-base">
+            ★
+          </span>
         ))}
       </div>
 
@@ -54,7 +56,7 @@ export function TestimonialCard({
 
       {photographerNote && (
         <div className="relative bg-[#1A2744]/[0.04] border-l-4 border-[#C9A96E] rounded-r-lg px-4 py-3 mb-5 z-10">
-          <p className="text-[10px] font-bold text-[#C9A96E] tracking-widest uppercase mb-1.5">
+          <p className="text-[10px] font-bold text-accent-ink tracking-widest uppercase mb-1.5">
             担当者メモ
           </p>
           <p className="text-xs text-[#1A2744] leading-relaxed">{photographerNote}</p>
@@ -69,7 +71,9 @@ export function TestimonialCard({
           </div>
           <div className="text-right">
             <p className="text-[10px] text-[#6B7280] tracking-wide uppercase mb-1">Result</p>
-            <p className="text-xs font-bold text-[#06C755]">{before} → {after}</p>
+            <p className="text-xs font-bold text-cta-ink">
+              {before} → {after}
+            </p>
           </div>
         </div>
       </div>

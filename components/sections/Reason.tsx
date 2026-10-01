@@ -48,15 +48,11 @@ export function Reason() {
               {/* 大きな番号 */}
               <div className="flex-shrink-0 flex items-center pl-6 pr-2 sm:pr-4">
                 <span
-                  className="block font-bold leading-none select-none"
+                  aria-hidden="true"
+                  className="block font-bold leading-none select-none text-[#C9A96E]/45 tabular-nums"
                   style={{
                     fontFamily: 'var(--font-heading)',
                     fontSize: 'clamp(3.5rem, 8vw, 5rem)',
-                    background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
-                    WebkitBackgroundClip: 'text',
-                    WebkitTextFillColor: 'transparent',
-                    backgroundClip: 'text',
-                    opacity: 0.35,
                   }}
                 >
                   {reason.number}

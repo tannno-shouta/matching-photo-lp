@@ -53,16 +53,8 @@ export function BottomCTA() {
             className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-6"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
-            <span
-              style={{
-                background: 'linear-gradient(135deg, #C9A96E 0%, #E8C97A 50%, #C9A96E 100%)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                backgroundClip: 'text',
-              }}
-            >
-              「垢抜けた」1枚
-            </span>で、<br />
+            <span className="text-[#E8C97A]">「垢抜けた」1枚</span>で、
+            <br />
             いいねが変わる。
           </h2>
 
