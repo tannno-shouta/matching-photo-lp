@@ -39,7 +39,8 @@ export function PhotographerComparison() {
             className="relative bg-white border border-[#E5E7EB] rounded-2xl p-6 sm:p-7 opacity-[0.92]"
           >
             {/* バツのバッジ */}
-            <div className="absolute -top-3 left-6 inline-flex items-center gap-1.5 bg-[#9CA3AF] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">
+            {/* 10px の白文字は #9CA3AF の上で 2.5:1。面を締めて文字を読ませる */}
+            <div className="absolute -top-3 left-6 inline-flex items-center gap-1.5 bg-[#5B6472] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">
               <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
                 <path d="M18 6L6 18M6 6l12 12" />
               </svg>
@@ -90,7 +91,8 @@ export function PhotographerComparison() {
             className="relative bg-white border-2 border-[#C9A96E] rounded-2xl p-6 sm:p-7"
           >
             {/* チェックのバッジ */}
-            <div className="absolute -top-3 left-6 inline-flex items-center gap-1.5 bg-gradient-to-r from-[#C9A96E] to-[#E8C97A] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full shadow-md">
+            {/* ゴールド面の上の白文字は 2.2:1。面はブランド色のまま、文字を紺に置く */}
+            <div className="absolute -top-3 left-6 inline-flex items-center gap-1.5 bg-gradient-to-r from-[#C9A96E] to-[#E8C97A] text-[#1A2744] text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full">
               <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M20 6L9 17l-5-5" />
               </svg>

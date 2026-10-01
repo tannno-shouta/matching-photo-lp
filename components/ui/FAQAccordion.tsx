@@ -18,13 +18,13 @@ export function FAQAccordion({ items }: FAQAccordionProps) {
   return (
     <div className="space-y-3">
       {items.map((item, i) => (
-        <div
-          key={i}
-          className="bg-white rounded-xl border border-[#E5E7EB] overflow-hidden"
-        >
+        // overflow-hidden をここに置くと、ボタンのフォーカスリング（外側に描かれる）が
+        // 丸ごとクリップされて見えなくなる。角丸は中身が収まるので clip は不要で、
+        // height を畳む側（回答パネル）だけが overflow-hidden を持てばよい。
+        <div key={i} className="bg-white rounded-xl border border-[#E5E7EB]">
           <button
             id={`faq-q-${i}`}
-            className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+            className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer rounded-xl"
             onClick={() => setOpenIndex(openIndex === i ? null : i)}
             aria-expanded={openIndex === i}
             aria-controls={`faq-a-${i}`}
@@ -48,8 +48,12 @@ export function FAQAccordion({ items }: FAQAccordionProps) {
           {/* 回答は常時DOMに置く（height:0で畳む）— JS非実行のAIクローラーにも本文を読ませるため */}
           <motion.div
             id={`faq-a-${i}`}
-            role="region"
-            aria-labelledby={`faq-q-${i}`}
+            /* 閉じている間は role を外す。height:0 / opacity:0 は見た目を畳むだけで
+               支援技術からは読めてしまい、常時 landmark にすると aria-expanded="false" と
+               矛盾して全問の回答が読み上げられる。
+               （本文自体は AI クローラー向けに DOM へ残す方針なので hidden は使わない） */
+            role={openIndex === i ? 'region' : undefined}
+            aria-labelledby={openIndex === i ? `faq-q-${i}` : undefined}
             initial={false}
             animate={{
               height: openIndex === i ? 'auto' : 0,

@@ -76,9 +76,17 @@ textarea:focus-visible,
     0 0 0 4px #1a2744 !important;
 }
 
-/* 強制カラーモードでは box-shadow が落ちるので outline に退避する */
+/* 強制カラーモードでは box-shadow が UA に落とされるので outline に退避する。
+   セレクタは上のリングと同じ詳細度(0,1,1)で書くこと。:focus-visible 単体(0,1,0)だと
+   上の outline:none に負けて、フォーカス表示が完全に消える。 */
 @media (forced-colors: active) {
-  :focus-visible {
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
     outline: 3px solid CanvasText;
     outline-offset: 2px;
     box-shadow: none;
