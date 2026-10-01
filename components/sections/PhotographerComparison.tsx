@@ -24,7 +24,6 @@ export function PhotographerComparison() {
     <section className="relative py-20 px-4 bg-[#F5F1EA] overflow-hidden" id="photographer-comparison">
       <div className="relative z-10 max-w-5xl mx-auto">
         <SectionHeading
-          eyebrow="Pro vs App-Specialized"
           title="プロカメラマンと、アプリ専門カメラマンの違い"
           subtitle={'同じ"プロ撮影"でも、アプリで結果が出るかは別の話。'}
         />
@@ -98,7 +97,7 @@ export function PhotographerComparison() {
               アプリで結果が出る
             </div>
 
-            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-accent-ink mb-2 mt-1">
+            <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-[#856A38] mb-2 mt-1">
               アプリ専門カメラマン
             </p>
             <h3

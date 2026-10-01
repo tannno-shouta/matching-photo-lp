@@ -7,7 +7,6 @@ export function FAQ() {
     <section className="py-20 px-4 bg-[#FAFAF8]" id="faq">
       <div className="max-w-3xl mx-auto">
         <SectionHeading
-          eyebrow="FAQ"
           title="よくある質問"
           subtitle="ご予約前の不安を先回りして解消します。他にもご質問があればLINEでお気軽にどうぞ。"
         />

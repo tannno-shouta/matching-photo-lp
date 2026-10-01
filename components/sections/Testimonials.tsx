@@ -19,7 +19,6 @@ export function Testimonials() {
     <section className="relative py-20 px-4 bg-[#0d1f3c] overflow-hidden" id="testimonials">
       <div className="relative z-10 max-w-5xl mx-auto">
         <SectionHeading
-          eyebrow="Testimonials"
           title="お客様の声・実績"
           subtitle="「2週間で5人とデート」「付き合いました」── あなたと同じ悩みを持っていた男性たちの、リアルな結果です。"
           light

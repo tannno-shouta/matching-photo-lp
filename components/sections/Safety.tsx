@@ -11,7 +11,6 @@ export function Safety() {
     <section id="safety" className="py-20 px-4 bg-white">
       <div className="max-w-5xl mx-auto">
         <SectionHeading
-          eyebrow="Safety"
           title="ご依頼前の、安心ポイント"
           subtitle="初めての方でも迷わず一歩踏み出せるように。撮影前から撮影後まで、安心して任せられる仕組みを。"
         />

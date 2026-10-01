@@ -27,6 +27,7 @@ export function Reason() {
     <section className="py-20 px-4 bg-[#FAFAF8]" id="reason">
       <div className="max-w-4xl mx-auto">
         <SectionHeading
+          divider
           eyebrow="Why Us"
           title="選ばれる3つの理由"
           subtitle="撮るだけのカメラマンとは違う。「垢抜け」から撮影までオールインワン、しかも「好み女性から逆算」するから、結果が変わる。"

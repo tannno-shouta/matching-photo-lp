@@ -10,6 +10,7 @@ export function Pricing() {
     <section className="py-20 px-4 bg-white" id="pricing">
       <div className="max-w-5xl mx-auto">
         <SectionHeading
+          divider
           eyebrow="Pricing"
           title="料金プラン"
           subtitle="全プラン「垢抜け」サポート標準装備。初めての方はスタンダード（60分・10枚・15,000円、今月残り3枠）が断然おすすめ。"

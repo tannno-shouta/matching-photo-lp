@@ -32,6 +32,7 @@ export function BeforeAfter() {
     <section className="relative py-20 px-4 bg-[#1A2744] overflow-hidden" id="before-after">
       <div className="relative z-10 max-w-4xl mx-auto">
         <SectionHeading
+          divider
           eyebrow="Before / After"
           title="こんなに変わります"
           subtitle="スマホ自撮りとプロ撮影の差を、スライダーで比べてみてください。"

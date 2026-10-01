@@ -38,7 +38,6 @@ export function Flow() {
     <section className="py-20 px-4 bg-white" id="flow">
       <div className="max-w-3xl mx-auto">
         <SectionHeading
-          eyebrow="Flow"
           title="撮影の流れ"
           subtitle="LINEで相談するだけ。最短3日で予約完了。撮影後3〜5日で写真が届き、その日からいいねが変わり始めます。"
         />
@@ -78,7 +77,7 @@ export function Flow() {
                 </div>
 
                 <div className="bg-[#FAFAF8] rounded-2xl p-5 flex-1 border border-[#E5E7EB] hover:border-[#C9A96E]/30 hover:shadow-sm transition-all duration-300">
-                  <span className="text-accent-ink font-bold text-xs tracking-widest uppercase block mb-2">
+                  <span className="text-[#856A38] font-bold text-xs tracking-widest uppercase block mb-2">
                     Step {step.step}
                   </span>
                   <h3 className="font-bold text-[#1A2744] mb-1">{step.title}</h3>

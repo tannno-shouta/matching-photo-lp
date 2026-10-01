@@ -9,6 +9,7 @@ export function PainPoints() {
     <section className="py-20 px-4 bg-white" id="pain">
       <div className="max-w-4xl mx-auto">
         <SectionHeading
+          divider
           eyebrow="Problem"
           title="あなたの写真、マッチしない理由があります"
           subtitle="マッチングアプリで「いいね」が増えない男性の9割は、写真が原因です。心当たりのある写真はありますか？"
@@ -60,7 +61,7 @@ export function PainPoints() {
           </div>
 
           <h3 className="text-2xl font-bold text-[#1A2744]" style={{ fontFamily: 'var(--font-heading)' }}>
-            女性が本能的に好む<span className="text-accent-ink">3つの要素</span>
+            女性が本能的に好む<span className="text-[#856A38]">3つの要素</span>
           </h3>
         </motion.div>
 

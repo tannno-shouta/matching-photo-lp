@@ -11,7 +11,6 @@ export function WhyPhotosMatter() {
     <section className="py-20 px-4 bg-[#FAFAF8]" id="why-photos">
       <div className="max-w-5xl mx-auto">
         <SectionHeading
-          eyebrow="Why Photos Matter"
           title="マッチングの成否、その9割は写真で決まると言われている。"
           subtitle="どんなに中身が良くても、写真で止まらなければ出会いは生まれない。「写真が9割」と言われるほど、マッチングアプリでは第一印象がすべてを左右します。"
         />
@@ -30,7 +29,7 @@ export function WhyPhotosMatter() {
               className="relative bg-white border border-[#E5E7EB] rounded-2xl p-5 hover:border-[#C9A96E]/40 hover:shadow-md transition-all duration-300"
             >
               <p
-                className="text-3xl md:text-4xl font-bold mb-2 leading-none text-accent-ink tabular-nums"
+                className="text-3xl md:text-4xl font-bold mb-2 leading-none text-[#856A38] tabular-nums"
                 style={{ fontFamily: 'var(--font-heading)' }}
               >
                 {point.value}
@@ -84,7 +83,7 @@ export function WhyPhotosMatter() {
           <br />
           <strong>「撮る前の垢抜け」までやって、はじめて9割が機能する。</strong>
           <br />
-          しかも<strong className="text-accent-ink">「誰に刺さるか」まで設計して</strong>、はじめて好みの女性に届く。
+          しかも<strong className="text-[#856A38]">「誰に刺さるか」まで設計して</strong>、はじめて好みの女性に届く。
         </motion.p>
       </div>
     </section>

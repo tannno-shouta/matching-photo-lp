@@ -75,7 +75,7 @@ export function PricingCard({
           <li key={i} className="flex items-start gap-2 text-sm">
             <span
               aria-hidden="true"
-              className={`font-bold mt-0.5 flex-shrink-0 ${isRecommended ? 'text-[#C9A96E]' : 'text-accent-ink'}`}
+              className={`font-bold mt-0.5 flex-shrink-0 ${isRecommended ? 'text-[#C9A96E]' : 'text-[#856A38]'}`}
             >
               ✓
             </span>

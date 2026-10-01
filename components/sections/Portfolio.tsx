@@ -10,7 +10,6 @@ export function Portfolio() {
     <section className="py-20 px-4 bg-white" id="portfolio">
       <div className="max-w-5xl mx-auto">
         <SectionHeading
-          eyebrow="Portfolio"
           title="撮影実績・ポートフォリオ"
           subtitle="マッチングアプリでいいねされる自然体の写真を、福岡の人気スポットで撮影しています。"
         />

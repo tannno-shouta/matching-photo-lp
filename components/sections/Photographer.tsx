@@ -10,7 +10,6 @@ export function Photographer() {
     <section id="photographer" className="py-20 px-4 bg-[#FAFAF8]">
       <div className="max-w-5xl mx-auto">
         <SectionHeading
-          eyebrow="Photographer"
           title="撮影を担当するメンバー"
           subtitle="「垢抜け」から撮影まで、責任を持ってプロデュース。顔と経歴の見えるサービスを。"
         />
