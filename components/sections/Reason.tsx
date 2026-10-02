@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { COMPETITOR_COMPARISON, REASONS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 
@@ -35,12 +34,8 @@ export function Reason() {
 
         <div className="space-y-6">
           {REASONS.map((reason, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true, margin: '-80px' }}
-              transition={{ duration: 0.4, delay: i * 0.06 }}
               className="relative flex gap-0 bg-white rounded-2xl border border-[#E5E7EB] overflow-hidden hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
               {/* 大きな番号 */}
@@ -69,16 +64,12 @@ export function Reason() {
                   {ICONS[i]}
                 </div>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
         {/* 他カメラマンとの違い 対比表 */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.6 }}
+        <div
           className="mt-16"
         >
           <h3
@@ -155,7 +146,7 @@ export function Reason() {
               </div>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { Button } from '../ui/Button';
 import { LINE_URL } from '@/lib/constants';
 
@@ -22,11 +21,7 @@ export function BottomCTA() {
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none bg-[#1A2744]/55" />
 
       <div className="relative z-10 max-w-3xl mx-auto text-center text-white">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.7 }}
+        <div
         >
           {/* 残枠バッジ — ゴールド */}
           <div className="inline-block mb-8">
@@ -72,7 +67,7 @@ export function BottomCTA() {
               <span key={i} className="hover:text-white/70 transition-colors duration-200">{item}</span>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { MATCH_POINTS, PAIN_POINTS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 
@@ -86,12 +85,8 @@ export function PainPoints() {
         {/* NG例 */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
           {PAIN_POINTS.map((point, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="relative bg-[#1A2744]/5 border border-[#1A2744]/20 rounded-2xl p-5 overflow-hidden"
             >
               {/* NG バッジ */}
@@ -107,16 +102,12 @@ export function PainPoints() {
                   <p className="text-[#5B6472] text-sm leading-relaxed">{point.description}</p>
                 </div>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
         {/* 橋渡し区切り */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.6 }}
+        <div
           className="relative text-center mb-12"
         >
           {/* 区切りライン */}
@@ -131,17 +122,13 @@ export function PainPoints() {
           <h3 className="text-2xl font-bold text-[#1A2744]" style={{ fontFamily: 'var(--font-heading)' }}>
             女性が本能的に好む<span className="text-[#856A38]">3つの要素</span>
           </h3>
-        </motion.div>
+        </div>
 
         {/* OK例 */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {MATCH_POINTS.map((point, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="relative bg-[#C9A96E]/8 border border-[#C9A96E]/30 rounded-2xl p-5 overflow-hidden"
             >
               {/* OK バッジ */}
@@ -157,21 +144,17 @@ export function PainPoints() {
                 </div>
                 <p className="text-[#1A1A1A] text-sm leading-relaxed font-medium">{point.text}</p>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
-        <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.5 }}
+        <p
           className="text-center text-[#5B6472] mt-10 text-sm"
         >
           「作りすぎない、でもちゃんとした写真」が最も反応される ──
           <br className="sm:hidden" />
           では、なぜ<strong className="text-[#1A2744]">写真で9割が決まる</strong>のか？
-        </motion.p>
+        </p>
       </div>
     </section>
   );

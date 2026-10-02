@@ -24,14 +24,13 @@ export function Header() {
     return () => window.removeEventListener('scroll', handler);
   }, []);
 
+  // 降りてくる動きは CSS（.header-enter）側に置いている。framer-motion の initial で書くと
+  // SSR の HTML に opacity:0 が入り、JS が動かないとナビと CTA ごと見えなくなるため。
   return (
-    <motion.header
-      className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,box-shadow,color] duration-300 ${
+    <header
+      className={`header-enter fixed top-0 left-0 right-0 z-50 transition-[background-color,box-shadow,color] duration-300 ${
         isScrolled ? 'bg-white/95 backdrop-blur-sm shadow-md' : 'bg-transparent'
       }`}
-      initial={{ y: -80, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.6, ease: 'easeOut' }}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         {/* ロゴ */}
@@ -102,6 +101,6 @@ export function Header() {
           </Button>
         </nav>
       </motion.div>
-    </motion.header>
+    </header>
   );
 }

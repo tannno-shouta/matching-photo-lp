@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { PRICING_PLANS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 import { PricingCard } from '../ui/PricingCard';
@@ -17,11 +16,7 @@ export function Pricing() {
         />
 
         {/* 標準装備バナー */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+        <div
           className="flex items-center justify-center mb-10 -mt-2"
         >
           <span
@@ -32,7 +27,7 @@ export function Pricing() {
           >
             全プラン「垢抜け」サポート標準装備
           </span>
-        </motion.div>
+        </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-start max-w-3xl mx-auto">
           {PRICING_PLANS.map((plan, i) => (
@@ -40,11 +35,7 @@ export function Pricing() {
           ))}
         </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.5 }}
+        <div
           className="text-center mt-10 space-y-2"
         >
           <p className="text-[#5B6472] text-sm">
@@ -53,7 +44,7 @@ export function Pricing() {
           <p className="text-[#5B6472] text-sm">
             ※ 学割・リピーター割引あり。LINEでご相談ください。
           </p>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

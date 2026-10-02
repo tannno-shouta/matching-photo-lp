@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { LOCATIONS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
@@ -16,12 +15,8 @@ export function Location() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {LOCATIONS.map((loc, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E5E7EB] group"
             >
               <div className="relative h-56 sm:h-[260px] bg-gradient-to-br from-[#1A2744] to-[#243560]">
@@ -45,19 +40,15 @@ export function Location() {
                 <h3 className="font-bold text-[#1A2744] text-lg mb-1">{loc.name}</h3>
                 <p className="text-[#5B6472] text-sm leading-relaxed">{loc.description}</p>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
-        <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.5 }}
+        <p
           className="text-center text-[#5B6472] text-sm mt-8"
         >
           上記以外のスポットもご相談ください。あなたの「好み女性像」に合わせた最適な場所を一緒に設計します。
-        </motion.p>
+        </p>
       </div>
     </section>
   );

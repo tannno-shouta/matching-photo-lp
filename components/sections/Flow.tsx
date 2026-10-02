@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { FLOW_STEPS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 import { Button } from '../ui/Button';
@@ -48,12 +47,8 @@ export function Flow() {
 
           <div className="space-y-6">
             {FLOW_STEPS.map((step, i) => (
-              <motion.div
+              <div
                 key={i}
-                initial={{ opacity: 0 }}
-                whileInView={{ opacity: 1 }}
-                viewport={{ once: true, margin: '-60px' }}
-                transition={{ duration: 0.5, delay: i * 0.06 }}
                 className="flex gap-5 sm:gap-6 relative"
               >
                 {/* ステップバッジ */}
@@ -83,16 +78,12 @@ export function Flow() {
                   <h3 className="font-bold text-[#1A2744] mb-1">{step.title}</h3>
                   <p className="text-[#5B6472] text-sm leading-relaxed">{step.description}</p>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.6 }}
+        <div
           className="text-center mt-12"
         >
           <p className="text-[#5B6472] text-sm mb-6">
@@ -105,7 +96,7 @@ export function Flow() {
             </svg>
             LINEで無料相談する
           </Button>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

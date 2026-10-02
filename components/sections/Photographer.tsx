@@ -1,7 +1,6 @@
 'use client';
 
 import Image from 'next/image';
-import { motion, useReducedMotion } from 'framer-motion';
 import { PHOTOGRAPHERS, type Photographer as PhotographerType } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 
@@ -32,14 +31,9 @@ function PhotographerCard({
   index: number;
 }) {
   const { name, role, badge, imageSrc, careers, strengths, message, social } = photographer;
-  const shouldReduceMotion = useReducedMotion();
 
   return (
-    <motion.article
-      initial={shouldReduceMotion ? false : { opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.4, delay: index * 0.1 }}
+    <article
       className="relative bg-white rounded-2xl border border-[#E5E7EB] overflow-hidden hover:border-[#C9A96E]/40 transition-colors duration-300 flex flex-col"
     >
       {/* 顔写真エリア */}
@@ -149,7 +143,7 @@ function PhotographerCard({
           </div>
         )}
       </div>
-    </motion.article>
+    </article>
   );
 }
 

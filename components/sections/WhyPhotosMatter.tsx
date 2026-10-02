@@ -1,11 +1,9 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
 import { PHOTO_MATTERS_POINTS, PHOTO_CHECKLIST } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 
 export function WhyPhotosMatter() {
-  const shouldReduceMotion = useReducedMotion();
 
   return (
     <section className="py-20 px-4 bg-[#FAFAF8]" id="why-photos">
@@ -16,11 +14,7 @@ export function WhyPhotosMatter() {
         />
 
         {/* 4つの根拠グリッド — カード群は一括フェードに軽量化 */}
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.5 }}
+        <div
           className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-14"
         >
           {PHOTO_MATTERS_POINTS.map((point, i) => (
@@ -38,14 +32,10 @@ export function WhyPhotosMatter() {
               <p className="text-xs text-[#5B6472] leading-relaxed">{point.detail}</p>
             </div>
           ))}
-        </motion.div>
+        </div>
 
         {/* チェックリスト */}
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.6 }}
+        <div
           className="relative bg-[#1A2744] rounded-2xl p-6 sm:p-8 overflow-hidden"
         >
           <h3
@@ -69,14 +59,10 @@ export function WhyPhotosMatter() {
               </li>
             ))}
           </ul>
-        </motion.div>
+        </div>
 
         {/* 着地コピー */}
-        <motion.p
-          initial={shouldReduceMotion ? false : { opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.3 }}
+        <p
           className="text-center text-[#1A2744] mt-10 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto"
         >
           撮影技術だけでは足りない。
@@ -84,7 +70,7 @@ export function WhyPhotosMatter() {
           <strong>「撮る前の垢抜け」までやって、はじめて9割が機能する。</strong>
           <br />
           しかも<strong className="text-[#856A38]">「誰に刺さるか」まで設計して</strong>、はじめて好みの女性に届く。
-        </motion.p>
+        </p>
       </div>
     </section>
   );

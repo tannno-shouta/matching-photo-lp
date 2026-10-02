@@ -1,6 +1,5 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
 import type { Testimonial } from '@/lib/constants';
 
 type TestimonialCardProps = Testimonial & { index: number };
@@ -15,14 +14,9 @@ export function TestimonialCard({
   index,
   photographerNote,
 }: TestimonialCardProps) {
-  const shouldReduceMotion = useReducedMotion();
 
   return (
-    <motion.div
-      initial={shouldReduceMotion ? false : { opacity: 0 }}
-      whileInView={{ opacity: 1 }}
-      viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.5, delay: index * 0.06 }}
+    <div
       className="relative bg-white rounded-2xl p-6 shadow-md border border-[#E5E7EB] min-w-[300px] max-w-[360px] flex-shrink-0 lg:min-w-0 lg:max-w-none lg:flex-shrink lg:w-full overflow-hidden hover:border-[#C9A96E]/40 hover:shadow-lg transition-[border-color,box-shadow] duration-300"
     >
       {/* 装飾クォート */}
@@ -83,6 +77,6 @@ export function TestimonialCard({
           </div>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }

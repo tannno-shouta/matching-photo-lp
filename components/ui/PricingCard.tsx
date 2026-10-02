@@ -1,6 +1,5 @@
 'use client';
 
-import { motion } from 'framer-motion';
 import { Button } from './Button';
 import { LINE_URL } from '@/lib/constants';
 
@@ -26,11 +25,7 @@ export function PricingCard({
   index,
 }: PricingCardProps) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 16 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.5, delay: index * 0.06 }}
+    <div
       className={`relative rounded-2xl p-6 flex flex-col ${
         isRecommended
           ? 'bg-[#1A2744] text-white shadow-2xl scale-105 ring-2 ring-[#C9A96E]'
@@ -105,6 +100,6 @@ export function PricingCard({
           {ctaText}
         </Button>
       </div>
-    </motion.div>
+    </div>
   );
 }

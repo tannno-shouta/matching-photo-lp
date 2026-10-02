@@ -1,6 +1,5 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
 import { SectionHeading } from '../ui/SectionHeading';
 
 const PRO_POINTS = [
@@ -18,7 +17,6 @@ const APP_POINTS = [
 ];
 
 export function PhotographerComparison() {
-  const shouldReduceMotion = useReducedMotion();
 
   return (
     <section className="relative py-20 px-4 bg-[#F5F1EA] overflow-hidden" id="photographer-comparison">
@@ -31,11 +29,7 @@ export function PhotographerComparison() {
         {/* 2カラム対比 */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6 mb-12">
           {/* 左：プロカメラマン */}
-          <motion.div
-            initial={shouldReduceMotion ? false : { opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.6 }}
+          <div
             className="relative bg-white border border-[#E5E7EB] rounded-2xl p-6 sm:p-7 opacity-[0.92]"
           >
             {/* バツのバッジ */}
@@ -80,14 +74,10 @@ export function PhotographerComparison() {
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </div>
 
           {/* 右：アプリ専門カメラマン */}
-          <motion.div
-            initial={shouldReduceMotion ? false : { opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.4, delay: 0.1 }}
+          <div
             className="relative bg-white border-2 border-[#C9A96E] rounded-2xl p-6 sm:p-7"
           >
             {/* チェックのバッジ */}
@@ -132,15 +122,11 @@ export function PhotographerComparison() {
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </div>
         </div>
 
         {/* 理由ハイライト：なぜ"友達感"が効くのか */}
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.6 }}
+        <div
           className="relative max-w-3xl mx-auto"
         >
           <div className="relative bg-[#1A2744] rounded-2xl p-7 sm:p-9 overflow-hidden">
@@ -171,7 +157,7 @@ export function PhotographerComparison() {
               スペックでも顔でもなく、<span className="text-white/90 font-bold">写真から漏れ出る生活感</span>こそが、女性に安心と興味を与える最大の武器です。
             </p>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

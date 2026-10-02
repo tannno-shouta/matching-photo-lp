@@ -1,6 +1,5 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
 
 interface SectionHeadingProps {
   eyebrow?: string;
@@ -21,15 +20,10 @@ export function SectionHeading({
   light = false,
   divider = false,
 }: SectionHeadingProps) {
-  const shouldReduceMotion = useReducedMotion();
 
   return (
-    <motion.div
+    <div
       className={`mb-12 ${center ? 'text-center' : ''}`}
-      initial={shouldReduceMotion ? false : { opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-80px' }}
-      transition={{ duration: 0.6 }}
     >
       {eyebrow && (
         <p
@@ -79,6 +73,6 @@ export function SectionHeading({
           />
         </div>
       )}
-    </motion.div>
+    </div>
   );
 }

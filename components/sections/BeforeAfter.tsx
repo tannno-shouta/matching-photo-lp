@@ -1,6 +1,5 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
 import { BeforeAfterSlider } from '../ui/BeforeAfterSlider';
 import { SectionHeading } from '../ui/SectionHeading';
 
@@ -26,7 +25,6 @@ const CHANGE_POINTS = [
 ];
 
 export function BeforeAfter() {
-  const shouldReduceMotion = useReducedMotion();
 
   return (
     <section className="relative py-20 px-4 bg-[#1A2744] overflow-hidden" id="before-after">
@@ -39,11 +37,7 @@ export function BeforeAfter() {
           light
         />
 
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.7 }}
+        <div
           className="max-w-2xl mx-auto mb-10"
         >
           <BeforeAfterSlider
@@ -55,14 +49,10 @@ export function BeforeAfter() {
           <p className="text-center text-white/65 text-xs mt-3 tracking-widest uppercase">
             ← drag to compare →
           </p>
-        </motion.div>
+        </div>
 
         {/* 変えたポイント — 偶然ではなく設計の結果であることを証明 */}
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-60px' }}
-          transition={{ duration: 0.6 }}
+        <div
           className="max-w-3xl mx-auto mb-12"
         >
           <p className="text-center text-[#C9A96E] text-[11px] font-bold tracking-[0.25em] uppercase mb-5">
@@ -70,32 +60,24 @@ export function BeforeAfter() {
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {CHANGE_POINTS.map((point, i) => (
-              <motion.div
+              <div
                 key={point.label}
-                initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: 0.1 + i * 0.08 }}
                 className="relative bg-white/[0.06] border border-white/10 rounded-xl px-4 py-3.5 hover:border-[#C9A96E]/40 transition-colors duration-300"
               >
                 <p className="text-[#C9A96E] text-[10px] font-bold tracking-widest uppercase mb-1.5">
                   {point.label}
                 </p>
                 <p className="text-white/80 text-xs leading-relaxed">{point.detail}</p>
-              </motion.div>
+              </div>
             ))}
           </div>
-        </motion.div>
+        </div>
 
         {/* メトリクス — 大きな数字で訴求 */}
         <div className="grid grid-cols-3 gap-4 max-w-2xl mx-auto text-center">
           {METRICS.map((item, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
               className="relative bg-white/8 border border-white/10 rounded-2xl p-4 overflow-hidden group hover:border-[#C9A96E]/40 transition-colors duration-300"
             >
               <p className="text-[#C9A96E] text-[10px] font-bold mb-3 tracking-widest uppercase">{item.label}</p>
@@ -106,7 +88,7 @@ export function BeforeAfter() {
               >
                 {item.after}
               </p>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

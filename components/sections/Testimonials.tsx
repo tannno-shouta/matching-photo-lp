@@ -1,6 +1,5 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
 import { useRef } from 'react';
 import { STATS, TESTIMONIALS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
@@ -8,7 +7,6 @@ import { TestimonialCard } from '../ui/TestimonialCard';
 
 export function Testimonials() {
   const scrollRef = useRef<HTMLDivElement>(null);
-  const shouldReduceMotion = useReducedMotion();
 
   const scroll = (dir: 'left' | 'right') => {
     if (!scrollRef.current) return;
@@ -27,12 +25,8 @@ export function Testimonials() {
         {/* カウンター */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-14 max-w-3xl mx-auto">
           {STATS.map((stat, i) => (
-            <motion.div
+            <div
               key={i}
-              initial={shouldReduceMotion ? false : { opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.06 }}
               className="bg-white/8 rounded-2xl p-5 text-center border border-white/10 hover:border-[#C9A96E]/40 hover:shadow-md transition-[border-color,box-shadow] duration-300"
             >
               <p className="text-3xl font-bold text-[#E8C97A] tabular-nums">
@@ -40,7 +34,7 @@ export function Testimonials() {
                 {stat.suffix}
               </p>
               <p className="text-white/60 text-xs mt-1">{stat.label}</p>
-            </motion.div>
+            </div>
           ))}
         </div>
 

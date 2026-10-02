@@ -1,20 +1,9 @@
 'use client';
 
-import { motion, useReducedMotion, type Variants } from 'framer-motion';
+import { useReducedMotion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { Button } from '../ui/Button';
 import { LINE_URL, STATS } from '@/lib/constants';
-
-// 0.15 x 7 要素 = 1 秒以上かけて組み上がっていた。待たせずに全体を見せる
-const containerVariants: Variants = {
-  hidden: {},
-  visible: { transition: { staggerChildren: 0.08 } },
-};
-
-const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 16 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.16, 1, 0.3, 1] } },
-};
 
 export function Hero() {
   const shouldReduceMotion = useReducedMotion();
@@ -61,24 +50,18 @@ export function Hero() {
       />
 
       {/* コンテンツ */}
-      <motion.div
-        className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center text-white pt-20 pb-16"
-        variants={containerVariants}
-        initial={shouldReduceMotion ? 'visible' : 'hidden'}
-        animate="visible"
-      >
+      {/* 入場は CSS（.hero-enter）側。SSR の HTML に opacity:0 を焼き込まないため */}
+      <div className="hero-enter relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center text-white pt-20 pb-16">
         {/* バッジ */}
-        <motion.div variants={itemVariants} className="mb-6">
+        <div className="mb-6">
           <span className="inline-flex items-center gap-2 bg-[#C9A96E]/15 border border-[#C9A96E]/50 text-[#C9A96E] text-sm font-bold px-5 py-2.5 rounded-full tracking-widest uppercase">
             <span className="w-1.5 h-1.5 bg-[#C9A96E] rounded-full inline-block" aria-hidden="true" />
             福岡の男性向け &quot;垢抜け&quot;プロフ撮影
           </span>
-        </motion.div>
+        </div>
 
         {/* メインコピー */}
-        <motion.h1
-          variants={itemVariants}
-          className="text-[1.75rem] sm:text-[2rem] lg:text-[2.5rem] font-bold leading-snug mb-6"
+        <h1 className="text-[1.75rem] sm:text-[2rem] lg:text-[2.5rem] font-bold leading-snug mb-6"
           style={{ fontFamily: 'var(--font-heading)' }}
         >
           マッチングは、
@@ -86,24 +69,20 @@ export function Hero() {
           <br />
           福岡で<span className="text-[#E8C97A]">垢抜けて</span>、<br />
           最高の1枚を。
-        </motion.h1>
+        </h1>
 
         {/* サブコピー */}
-        <motion.p
-          variants={itemVariants}
-          className="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto mb-4 leading-relaxed"
+        <p className="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto mb-4 leading-relaxed"
         >
           撮るだけじゃない。服装・髪・表情を整え、<strong className="text-white">好み女性に刺さるロケ</strong>で撮る&quot;オールインワン型&quot;。
-        </motion.p>
-        <motion.p
-          variants={itemVariants}
-          className="text-base text-white/65 mb-10 tracking-wide"
+        </p>
+        <p className="text-base text-white/65 mb-10 tracking-wide"
         >
           福岡で、<strong className="text-white/70">&quot;撮る前の垢抜け&quot;</strong>までやるから、写真1枚で出会いが変わる。
-        </motion.p>
+        </p>
 
         {/* CTA */}
-        <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
+        <div className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
           <Button href={LINE_URL} external variant="cta" size="lg" pulse>
             <svg
               aria-hidden="true"
@@ -124,17 +103,15 @@ export function Hero() {
           <Button href="#pricing" variant="outline" size="lg" className="border-white/40 text-white hover:bg-white hover:text-[#1A2744] backdrop-blur-sm">
             料金を見る
           </Button>
-        </motion.div>
+        </div>
 
         {/* マイクロコピー */}
-        <motion.p variants={itemVariants} className="text-white/65 text-xs -mt-8 mb-4 text-center">
+        <p className="text-white/65 text-xs -mt-8 mb-4 text-center">
           返信24h ・ 相談無料 ・ 全プラン&quot;垢抜け&quot;サポート標準装備
-        </motion.p>
+        </p>
 
         {/* 実績バッジ */}
-        <motion.div
-          variants={itemVariants}
-          className="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto"
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto"
         >
           {STATS.map((stat) => (
             <div
@@ -148,8 +125,8 @@ export function Hero() {
               <p className="text-xs text-white/60 mt-1">{stat.label}</p>
             </div>
           ))}
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
 
     </section>
   );
