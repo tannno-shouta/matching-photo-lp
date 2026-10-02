@@ -1,5 +1,3 @@
-'use client';
-
 import { FLOW_STEPS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 import { Button } from '../ui/Button';

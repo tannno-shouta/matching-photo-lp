@@ -1,5 +1,3 @@
-'use client';
-
 import { PRICING_PLANS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 import { PricingCard } from '../ui/PricingCard';
@@ -31,7 +29,7 @@ export function Pricing() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-start max-w-3xl mx-auto">
           {PRICING_PLANS.map((plan, i) => (
-            <PricingCard key={i} {...plan} index={i} />
+            <PricingCard key={plan.name} {...plan} />
           ))}
         </div>
 

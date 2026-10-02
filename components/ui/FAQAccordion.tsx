@@ -45,28 +45,21 @@ export function FAQAccordion({ items }: FAQAccordionProps) {
             </motion.span>
           </button>
 
-          {/* 回答は常時DOMに置く（height:0で畳む）— JS非実行のAIクローラーにも本文を読ませるため */}
+          {/* 回答は常時 DOM に置き、height:0 で畳むだけにする。
+              JS 非実行の AI クローラーにも本文を読ませるのがこのLPの方針なので、
+              静的 HTML に visibility:hidden や hidden 属性を焼き込まない。
+              そのぶん閉じた回答も支援技術からは読めてしまうが、開閉ボタン側で
+              aria-expanded / aria-controls を正しく張ることで構造は辿れるようにしてある。 */}
           <motion.div
             id={`faq-a-${i}`}
-            /* 閉じている間は role を外す。height:0 / opacity:0 は見た目を畳むだけで
-               支援技術からは読めてしまい、常時 landmark にすると aria-expanded="false" と
-               矛盾して全問の回答が読み上げられる。
-               （本文自体は AI クローラー向けに DOM へ残す方針なので hidden は使わない） */
             role={openIndex === i ? 'region' : undefined}
             aria-labelledby={openIndex === i ? `faq-q-${i}` : undefined}
             initial={false}
             animate={{
               height: openIndex === i ? 'auto' : 0,
               opacity: openIndex === i ? 1 : 0,
-              // height:0 / opacity:0 は見た目を畳むだけで支援技術からは読めてしまう。
-              // visibility を畳んで初めて読み上げから外れる（展開時は即 visible に戻す）。
-              visibility: openIndex === i ? 'visible' : 'hidden',
             }}
-            transition={{
-              duration: 0.3,
-              ease: 'easeInOut',
-              visibility: { delay: openIndex === i ? 0 : 0.3 },
-            }}
+            transition={{ duration: 0.3, ease: 'easeInOut' }}
             className="overflow-hidden"
           >
             <div className="px-6 pb-5 flex gap-3">

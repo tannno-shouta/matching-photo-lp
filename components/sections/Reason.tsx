@@ -1,5 +1,3 @@
-'use client';
-
 import { COMPETITOR_COMPARISON, REASONS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 

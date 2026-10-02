@@ -1,5 +1,3 @@
-'use client';
-
 import { Button } from './Button';
 import { LINE_URL } from '@/lib/constants';
 
@@ -11,7 +9,6 @@ interface PricingCardProps {
   features: string[];
   isRecommended?: boolean;
   ctaText: string;
-  index: number;
 }
 
 export function PricingCard({
@@ -22,7 +19,6 @@ export function PricingCard({
   features,
   isRecommended = false,
   ctaText,
-  index,
 }: PricingCardProps) {
   return (
     <div

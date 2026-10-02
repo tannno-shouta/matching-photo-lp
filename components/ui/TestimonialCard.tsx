@@ -1,8 +1,6 @@
-'use client';
-
 import type { Testimonial } from '@/lib/constants';
 
-type TestimonialCardProps = Testimonial & { index: number };
+type TestimonialCardProps = Testimonial;
 
 export function TestimonialCard({
   name,
@@ -11,7 +9,6 @@ export function TestimonialCard({
   after,
   comment,
   rating,
-  index,
   photographerNote,
 }: TestimonialCardProps) {
 

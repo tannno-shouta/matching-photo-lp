@@ -28,7 +28,10 @@ export function Header() {
   // SSR の HTML に opacity:0 が入り、JS が動かないとナビと CTA ごと見えなくなるため。
   return (
     <header
-      className={`header-enter fixed top-0 left-0 right-0 z-50 transition-[background-color,box-shadow,color] duration-300 ${
+      /* 背景だけ transition を掛けると、文字色（子要素で即時に切り替わる）と同期が崩れ、
+         切り替わりの 300ms だけ「紺の背景に紺の文字」になって読めなくなる。
+         影だけを滑らかにし、背景と文字色は従来どおり同時に切り替える。 */
+      className={`header-enter fixed top-0 left-0 right-0 z-50 transition-[box-shadow] duration-300 ${
         isScrolled ? 'bg-white/95 backdrop-blur-sm shadow-md' : 'bg-transparent'
       }`}
     >

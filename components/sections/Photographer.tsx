@@ -1,5 +1,3 @@
-'use client';
-
 import Image from 'next/image';
 import { PHOTOGRAPHERS, type Photographer as PhotographerType } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
@@ -14,8 +12,8 @@ export function Photographer() {
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {PHOTOGRAPHERS.map((p, i) => (
-            <PhotographerCard key={p.name} photographer={p} index={i} />
+          {PHOTOGRAPHERS.map((p) => (
+            <PhotographerCard key={p.name} photographer={p} />
           ))}
         </div>
       </div>
@@ -25,10 +23,8 @@ export function Photographer() {
 
 function PhotographerCard({
   photographer,
-  index,
 }: {
   photographer: PhotographerType;
-  index: number;
 }) {
   const { name, role, badge, imageSrc, careers, strengths, message, social } = photographer;
 

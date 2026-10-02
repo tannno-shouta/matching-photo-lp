@@ -1,5 +1,3 @@
-'use client';
-
 import { Button } from '../ui/Button';
 import { LINE_URL } from '@/lib/constants';
 
@@ -49,7 +47,7 @@ export function BottomCTA() {
           </p>
 
           <p className="text-white/65 text-sm mb-10 tracking-wide">
-            ご返信は<strong className="text-white/60">24時間以内</strong>にお送りします
+            ご返信は<strong className="text-white">24時間以内</strong>にお送りします
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -64,7 +62,7 @@ export function BottomCTA() {
           {/* 安心感 */}
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-10 text-sm text-white/65">
             {TRUST_ITEMS.map((item, i) => (
-              <span key={i} className="hover:text-white/70 transition-colors duration-200">{item}</span>
+              <span key={i} className="hover:text-white transition-colors duration-200">{item}</span>
             ))}
           </div>
         </div>

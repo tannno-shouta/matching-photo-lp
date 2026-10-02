@@ -1,5 +1,3 @@
-'use client';
-
 import { BeforeAfterSlider } from '../ui/BeforeAfterSlider';
 import { SectionHeading } from '../ui/SectionHeading';
 

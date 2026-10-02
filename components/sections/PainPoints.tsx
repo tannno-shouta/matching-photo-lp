@@ -1,5 +1,3 @@
-'use client';
-
 import { MATCH_POINTS, PAIN_POINTS } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 

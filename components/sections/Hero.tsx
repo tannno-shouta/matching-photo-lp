@@ -78,7 +78,7 @@ export function Hero() {
         </p>
         <p className="text-base text-white/65 mb-10 tracking-wide"
         >
-          福岡で、<strong className="text-white/70">&quot;撮る前の垢抜け&quot;</strong>までやるから、写真1枚で出会いが変わる。
+          福岡で、<strong className="text-white">&quot;撮る前の垢抜け&quot;</strong>までやるから、写真1枚で出会いが変わる。
         </p>
 
         {/* CTA */}

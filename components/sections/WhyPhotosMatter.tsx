@@ -1,5 +1,3 @@
-'use client';
-
 import { PHOTO_MATTERS_POINTS, PHOTO_CHECKLIST } from '@/lib/constants';
 import { SectionHeading } from '../ui/SectionHeading';
 

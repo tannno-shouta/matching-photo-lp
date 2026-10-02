@@ -65,7 +65,7 @@ export function Testimonials() {
           <div ref={scrollRef} className="overflow-x-auto lg:overflow-visible pb-4 scrollbar-hide">
             <div className="flex gap-4 w-max lg:grid lg:grid-cols-2 lg:gap-6 lg:w-full">
               {TESTIMONIALS.map((t, i) => (
-                <TestimonialCard key={i} {...t} index={i} />
+                <TestimonialCard key={t.name} {...t} />
               ))}
             </div>
           </div>
